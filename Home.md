@@ -76,7 +76,8 @@ Each radio slot functions the same; they will be combined below
 *Reset Radio Overlay - Clicking the RESET button will hide the overlay and anchor in the default position on your desktop with full Opacity (fully visible)
 
 ##SimpleRadio in DCS
-NOTE: In order to move the SimpleRadio overlay, left-click on a Channel Name and drag
+In order to move the SimpleRadio overlay, left-click on a Channel Name and drag.
+SimpleRadio WILL NOT FUNCTION if you are not connected to a server; troubleshooting must be done while connected to a SimpleRadio server
 ####FC3/Su-25T/T-51D Modules
 In the Lo-Fidelity modules (referred to here as FC3 modules) there are no In-Game controls for SimpleRadio, everything must be done through the overlay and SimpleRadio keybinds
 *Frequency Change - 4 clickable buttons above and below the relevant radio Channel will increase and decrease the frequency respectively
