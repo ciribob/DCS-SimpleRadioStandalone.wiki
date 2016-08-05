@@ -80,12 +80,12 @@ In order to move the SimpleRadio overlay, left-click on a Channel Name and drag.
 SimpleRadio WILL NOT FUNCTION if you are not connected to a server; troubleshooting must be done while connected to a SimpleRadio server
 ####FC3/Su-25T/T-51D Modules
 In the Lo-Fidelity modules (referred to here as FC3 modules) there are no In-Game controls for SimpleRadio, everything must be done through the overlay and SimpleRadio keybinds
-*Frequency Change - 4 clickable buttons above and below the relevant radio Channel will increase and decrease the frequency respectively
-*Volume Control - the slider below a channel controls that channels volume
-*Guard - Right click on the frequency of a Channel to enable Guard for the mission specific channel Guard; a G will follow the frequency if this is enabled
-*Active Channel - The dot next to the active channel will be Green when no audio is being sent through; it will appear white if audio is being received on that channel
-*Inactive Channel - The dot next to inactive (but not disabled) channels will be Orange 
-*Disabled Channel - The dot next to disabled channels will be Red and either cannot be switched to in any manner while using the select module/aircraft
+* Frequency Change - 4 clickable buttons above and below the relevant radio Channel will increase and decrease the frequency respectively
+* Volume Control - the slider below a channel controls that channels volume
+* Guard - Right click on the frequency of a Channel to enable Guard for the mission specific channel Guard; a G will follow the frequency if this is enabled
+* Active Channel - The dot next to the active channel will be Green when no audio is being sent through; it will appear white if audio is being received on that channel
+* Inactive Channel - The dot next to inactive (but not disabled) channels will be Orange 
+* Disabled Channel - The dot next to disabled channels will be Red and either cannot be switched to in any manner while using the select module/aircraft
 
 ####Hi-Fi DCS Modules
 In Hi-Fi DCS modules, DCS-SimpleRadio, when properly installed, will link directly to the In-Game Cockpit radio settings. What you see in DCS is what SimpleRadio will follow, this includes Radio Frequencies, Radio Channels, Radio Volume, Channel Guard, Radio Squelch etc... 
