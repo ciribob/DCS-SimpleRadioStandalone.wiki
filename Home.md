@@ -1,0 +1,120 @@
+#Welcome to the DCS-SimpleRadio Stand Alone wiki!
+
+If you find any information in this wiki/documentation, please leave a comment or contact one of the contributors.
+
+#Contents
+* Features & Project Goal
+* Installation/Updating
+* How to Uninstall
+* Client Setup
+* Server Setup
+* Roadmap/Wishlist
+## Features & Project Goal
+The DCS SimpleRadio Standalone (SRSA) is a project originating as a TeamSpeak 3 plugin called DCS-SimpleRadio
+
+The goal of this project is to bring integrated Radio Comms into DCS similar to my existing TS plugin and others (Aries, UniversRadio, TARS) but without relying on TeamSpeak. 
+
+The Standalone is meant to compliment other VOIP software, like TeamSpeak or Discord, allowing players to use Full Radio voice comms if they want with the eventual goal of the program automatically connecting when connecting to a multiplayer server. TS is then used as a fall back to establish frequencies or for those that don't have the radio.
+
+As of August 4th, 2016, the following features are available
+
+* All FC3 Aircraft with Realistic Radios and Frequencies + Guard Frequencies
+* All Clickable cockpit aircraft including Gazelle
+* Hotkeys for PTT + Switching Active Radio (Gazelle + A10C + FC3 only)
+* In Cockpit PTT
+* Intercom Support in L-39
+* GCI / CA Radio
+* Voice encryption for A-10C and Mirage
+* Radio Overlay indicating current frequencies, selected radio and active light when Transmitting or Receiving
+* Built from Scratch voice protocol using OPUS encoding - allows much greater flexibility as I'm not dependant on TS3 or Mumble.
+* Client Microphone Boost
+* Audio Separation 
+
+## Installation & Setup
+1. Download and extract the .zip containing the latest release - available here: https://github.com/ciribob/DCS-SimpleRadioStandalone/releases
+
+2. Run the Installer.exe
+NOTE: If windows prevents the .exe from running, click "Show More" followed by "Run Anyway"; this will hopefully be fixed in future releases
+
+3. Step 1: Pick Install Location - This is the arbitrary install path for SimpleRadio Standalone, typically something like C:\Program Files\DCS-SimpleRadio-Standalone
+Note this path, so you are able to navigate to the program folder after installation
+
+4. Step 2: Locate Saved Games - Locate the folder that DCS settings are saved to, typically C\Users\CurrentUser\Saved Games\.
+NOTE: If your 1.5 and 2.0 saved games are in different parent folders, it is recommend to consolidate their Saved Games location in order to have SimpleRadio function on both DCS branches
+
+5. Step 3: Install Or Remove - To install or update to the latest version of DCS-SimpleRadio Standalone, click the 'Install/Update SimpleRadio' button. The installer may hang or become unresponsive until the dialogue indicating installation has completed appears. Updating will not change your keybindings! (We're thinking of you <3)
+
+6. All done! The folder you selected for 'Step 1: Pick Install Location' should now open. If you would like, create a shortcut for the 'SR-ClientRadio.exe' and/or 'SR_Server.exe' depending on which you would like to  use.
+
+##How to Uninstall
+Run the 'Installer.exe' and click the 'Remove DCS-SimpleRadio Standalone' button; If you have any feedback that would have prevented the uninstallation, please contact the project owner on GitHub!
+
+##Client Setup
+First, you must run the 'SR-ClientRadio.exe' in order to configure (and connect to servers of) SimpleRadio!
+####General
+Here you can select your Input (Microphone), Output Device (Speakers), modify the boost for both, preview your input audio, connect to a server,  and toggle the radio overlay.
+
+If you are connecting to a server on your device's subnet, you must connect to the IP of device on that subnet
+
+Preview audio will also preview any voice modulation; you hear what the server hears.
+
+####Controls
+Here is where you set up your Key Bindings for SimpleRadio
+Each radio slot functions the same; they will be combined below
+
+* Radio # - Set the key/button you want to change the active radio to Radio #
+* Radio # Modifier - If this is set, this key must also be pressed in order to change radios
+* Common PTT - Button used to enable Push to Talk (PTT)
+* Common PTT Modifier - If this is set, this key must also be pressed to enable Push To Talk
+* Overlay Toggle - Hide or Display the SimpleRadio overlay; for DCS Modules with fully modeled cockpits, hiding this will improve immersion, as the only Modules that allow the User to interact with the overlay are the FC3, SU-25T, and T-51D modules
+* Overlay Toggle Modifier - If this is set, this key must also be pressed to Hide or Display the SimpleRadio overlay
+
+####Settings
+* Radio Effects On/Off - When this button reads 'On' any input through your select Input Device will be modulated to simulate the typical distortion that comes with speaking over these kinds of radios.
+* Radio # Audio Channel - If you have Stereo audio enabled for your Output Device, this determines which channels the relevant radio audio will be sent. Left for the Left Channel, Right for the Right Channel, Both for the Left AND Right channels simultaneously
+*Radio Switch works as PTT - When this button reads 'On', the keybinding used to switch between radios will also act as Push to Talk in addition to switching your active radio. Common PTT will still function
+*Reset Radio Overlay - Clicking the RESET button will hide the overlay and anchor in the default position on your desktop with full Opacity (fully visible)
+
+##SimpleRadio in DCS
+NOTE: In order to move the SimpleRadio overlay, left-click on a Channel Name and drag
+####FC3/Su-25T/T-51D Modules
+In the Lo-Fidelity modules (referred to here as FC3 modules) there are no In-Game controls for SimpleRadio, everything must be done through the overlay and SimpleRadio keybinds
+*Frequency Change - 4 clickable buttons above and below the relevant radio Channel will increase and decrease the frequency respectively
+*Volume Control - the slider below a channel controls that channels volume
+*Guard - Right click on the frequency of a Channel to enable Guard for the mission specific channel Guard; a G will follow the frequency if this is enabled
+*Active Channel - The dot next to the active channel will be Green when no audio is being sent through; it will appear white if audio is being received on that channel
+*Inactive Channel - The dot next to inactive (but not disabled) channels will be Orange 
+*Disabled Channel - The dot next to disabled channels will be Red and either cannot be switched to in any manner while using the select module/aircraft
+
+####Hi-Fi DCS Modules
+In Hi-Fi DCS modules, DCS-SimpleRadio, when properly installed, will link directly to the In-Game Cockpit radio settings. What you see in DCS is what SimpleRadio will follow, this includes Radio Frequencies, Radio Channels, Radio Volume, Channel Guard, Radio Squelch etc... 
+
+There are a few exceptions
+A-10C/Gazelle : In order to change the active radio channel, you must use the Keybindings set in the SimpleRadio Client
+
+
+##Server Setup
+In order to host a DCS-SimpleRadio server, you must forward the following UDP/TCP ports: 5002, 5010. Once the necessary ports are open, simply run the 'SR-Server.exe'
+
+####Start/Stop Server
+Start and stop the server
+####Clients: #
+number of SR-Clients connected to the server
+####Client Admin
+View names of connected clients; The names of the clients will be displayed as follows:
+* <whitespace> if the Client is not in a DCS mission
+* 'player' if the Client is in a Single Player DCS mission
+* <DCS Multiplayer name> if the Client is in a Multi Player DCS mission
+Kick a client to kick that client
+Ban a client to ban that client
+####Secure Coalition Radios On/Off: TODO
+
+####Spectator Audio:
+When the button shows 'Enabled' spectators are given the ability to use SimpleRadio as if they were in a FC3 ship and may send/receive on any channel they select
+
+####Auto Export List: TODO
+
+
+If this is your first time hosting a server, there are plenty of guides on the internet already dedicated to port forwarding! If you believe you have your ports forwarded and are still unable to get users connected to your server, make sure you have forwarded the ports on EVERY ROUTER between you and your ISP. Many times, your ISP will have a sort of virtual router installed or a physical router specific to your connection, somewhere in the physical node of your area. You are typically free to edit these, though the IP address to connect to them can vary. Call your ISP if you believe this is the case and connect find the relevant IP to connect through
+
+##Roadmap/Wishlist: TODO
