@@ -108,6 +108,7 @@ View names of connected clients; The names of the clients will be displayed as f
 * <DCS Multiplayer name> if the Client is in a Multi Player DCS mission
 Kick a client to kick that client
 Ban a client to ban that client
+
 ####Secure Coalition Radios On/Off: TODO
 
 ####Spectator Audio:
