@@ -39,7 +39,7 @@ NOTE: If windows prevents the .exe from running, click "Show More" followed by "
 3. Step 1: Pick Install Location - This is the arbitrary install path for SimpleRadio Standalone, typically something like C:\Program Files\DCS-SimpleRadio-Standalone
 Note this path, so you are able to navigate to the program folder after installation
 
-4. Step 2: Locate Saved Games - Locate the folder that DCS settings are saved to, typically C\Users\CurrentUser\Saved Games\.
+4. Step 2: Locate Saved Games - Locate the folder that DCS settings are saved to, typically C:\Users\CurrentUser\Saved Games\.
 NOTE: If your 1.5 and 2.0 saved games are in different parent folders, it is recommend to consolidate their Saved Games location in order to have SimpleRadio function on both DCS branches
 
 5. Step 3: Install Or Remove - To install or update to the latest version of DCS-SimpleRadio Standalone, click the 'Install/Update SimpleRadio' button. The installer may hang or become unresponsive until the dialogue indicating installation has completed appears. Updating will not change your keybindings! (We're thinking of you <3)
