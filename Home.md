@@ -9,6 +9,7 @@ If you find any information in this wiki/documentation, please leave a comment o
 * Client Setup
 * Server Setup
 * Roadmap/Wishlist
+
 ## Features & Project Goal
 The DCS SimpleRadio Standalone (SRSA) is a project originating as a TeamSpeak 3 plugin called DCS-SimpleRadio
 
