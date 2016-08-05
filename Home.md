@@ -90,7 +90,7 @@ In the Lo-Fidelity modules (referred to here as FC3 modules) there are no In-Gam
 ####Hi-Fi DCS Modules
 In Hi-Fi DCS modules, DCS-SimpleRadio, when properly installed, will link directly to the In-Game Cockpit radio settings. What you see in DCS is what SimpleRadio will follow, this includes Radio Frequencies, Radio Channels, Radio Volume, Channel Guard, Radio Squelch etc... 
 
-There are a few exceptions
+There are a few exceptions, namely the 
 A-10C/Gazelle : In order to change the active radio channel, you must use the Keybindings set in the SimpleRadio Client
 
 
