@@ -11,31 +11,32 @@ If you find any information in this wiki/documentation, please leave a comment o
 * Roadmap/Wishlist
 
 ## Features & Project Goal
-The DCS SimpleRadio Standalone (SRSA) is a project originating as a TeamSpeak 3 plugin called DCS-SimpleRadio
+The DCS SimpleRadio Standalone (DCS-SRS) is a project originating as a TeamSpeak 3 plugin called DCS-SimpleRadio
 
-The goal of this project is to bring integrated Radio Comms into DCS similar to my existing TS plugin and others (Aries, UniversRadio, TARS) but without relying on TeamSpeak. 
+The goal of this project is to bring integrated Radio Comms into DCS similar to my existing TS plugin and others (Aries, UniversRadio, TARS) but **without** relying on TeamSpeak. 
 
-The Standalone is meant to compliment other VOIP software, like TeamSpeak or Discord, allowing players to use Full Radio voice comms if they want with the eventual goal of the program automatically connecting when connecting to a multiplayer server. TS is then used as a fall back to establish frequencies or for those that don't have the radio.
+The Standalone is meant to compliment other VOIP software, like TeamSpeak or Discord, allowing players to use Full Radio voice comms if they want with the eventual goal of the program automatically connecting when connecting to a multiplayer server. TS/Discord is then used as a fall back to establish frequencies or for those that don't have the radio.
 
 As of August 4th, 2016, the following features are available
 
 * All FC3 Aircraft with Realistic Radios and Frequencies + Guard Frequencies
 * All Clickable cockpit aircraft including Gazelle
-* Hotkeys for PTT + Switching Active Radio (Gazelle + A10C + FC3 only)
-* In Cockpit PTT
+* Hotkeys for PTT + Switching Active Radio (Gazelle + A10C + Mirage + FC3 only)
+* In Cockpit PTT - UH-1H, Mi-8, L-39, F-86, Mig-15, Mig-21, F5, P-51D / TF-51D
 * Intercom Support in L-39
 * GCI / CA Radio
 * Voice encryption for A-10C and Mirage
 * Radio Overlay indicating current frequencies, selected radio and active light when Transmitting or Receiving
 * Built from Scratch voice protocol using OPUS encoding - allows much greater flexibility as I'm not dependant on TS3 or Mumble.
 * Client Microphone Boost
-* Audio Separation 
+* Audio Separation - Left, Right or Both
+* Optional Radio Effects
 
 ## Installation & Setup
-1. Download and extract the .zip containing the latest release - available here: https://github.com/ciribob/DCS-SimpleRadioStandalone/releases
+1. Download and **extract **the .zip containing the latest release - available here: https://github.com/ciribob/DCS-SimpleRadioStandalone/releases
 
 2. Run the Installer.exe
-NOTE: If windows prevents the .exe from running, click "Show More" followed by "Run Anyway"; this will hopefully be fixed in future releases
+NOTE: If Windows prevents the .exe from running, click "Show More" followed by "Run Anyway"
 
 3. Step 1: Pick Install Location - This is the arbitrary install path for SimpleRadio Standalone, typically something like C:\Program Files\DCS-SimpleRadio-Standalone
 Note this path, so you are able to navigate to the program folder after installation
@@ -43,7 +44,7 @@ Note this path, so you are able to navigate to the program folder after installa
 4. Step 2: Locate Saved Games - Locate the folder that DCS settings are saved to, typically C:\Users\CurrentUser\Saved Games\.
 NOTE: If your 1.5 and 2.0 saved games are in different parent folders, it is recommend to consolidate their Saved Games location in order to have SimpleRadio function on both DCS branches
 
-5. Step 3: Install Or Remove - To install or update to the latest version of DCS-SimpleRadio Standalone, click the 'Install/Update SimpleRadio' button. The installer may hang or become unresponsive until the dialogue indicating installation has completed appears. Updating will not change your keybindings! (We're thinking of you <3)
+5. Step 3: Install Or Remove - To install or update to the latest version of DCS-SimpleRadio Standalone, click the 'Install/Update SimpleRadio' button. The installer may hang or become unresponsive until the dialogue indicating installation has completed appears. Updating should not change your keybindings! (We're thinking of you <3)
 
 6. All done! The folder you selected for 'Step 1: Pick Install Location' should now open. If you would like, create a shortcut for the 'SR-ClientRadio.exe' and/or 'SR_Server.exe' depending on which you would like to  use.
 
@@ -55,8 +56,6 @@ First, you must run the 'SR-ClientRadio.exe' in order to configure (and connect 
 ####General
 Here you can select your Input (Microphone), Output Device (Speakers), modify the boost for both, preview your input audio, connect to a server,  and toggle the radio overlay.
 
-If you are connecting to a server on your device's subnet, you must connect to the IP of device on that subnet
-
 Preview audio will also preview any voice modulation; you hear what the server hears.
 
 ####Controls
@@ -67,7 +66,7 @@ Each radio slot functions the same; they will be combined below
 * Radio # Modifier - If this is set, this key must also be pressed in order to change radios
 * Common PTT - Button used to enable Push to Talk (PTT)
 * Common PTT Modifier - If this is set, this key must also be pressed to enable Push To Talk
-* Overlay Toggle - Hide or Display the SimpleRadio overlay; for DCS Modules with fully modeled cockpits, hiding this will improve immersion, as the only Modules that allow the User to interact with the overlay are the FC3, SU-25T, and T-51D modules
+* Overlay Toggle - Hide or Display the SimpleRadio overlay. The only Modules that allow the User to interact with the overlay are the FC3 Aircraft, SU-25T and GCI / Spectators Slot
 * Overlay Toggle Modifier - If this is set, this key must also be pressed to Hide or Display the SimpleRadio overlay
 
 ####Settings
@@ -77,26 +76,25 @@ Each radio slot functions the same; they will be combined below
 * Reset Radio Overlay - Clicking the RESET button will hide the overlay and anchor in the default position on your desktop with full Opacity (fully visible)
 
 ##SimpleRadio in DCS
-In order to move the SimpleRadio overlay, left-click on a Channel Name and drag.
+In order to move the SimpleRadio overlay, left-click on a Channel Name or Frequecy and drag.
 SimpleRadio WILL NOT FUNCTION if you are not connected to a server; troubleshooting must be done while connected to a SimpleRadio server
-####FC3/Su-25T/T-51D Modules
-In the Lo-Fidelity modules (referred to here as FC3 modules) there are no In-Game controls for SimpleRadio, everything must be done through the overlay and SimpleRadio keybinds
+####FC3/Su-25T Modules
+In the Lo-Fidelity modules (referred to here as FC3 modules) or spectator / CA / GCI slot there are no In-Game controls for SimpleRadio, everything must be done through the overlay and SimpleRadio keybinds
 * Frequency Change - 4 clickable buttons above and below the relevant radio Channel will increase and decrease the frequency respectively
 * Volume Control - the slider below a channel controls that channels volume
-* Guard - Right click on the frequency of a Channel to enable Guard for the mission specific channel Guard; a G will follow the frequency if this is enabled
-* Active Channel - The dot next to the active channel will be Green when no audio is being sent through; it will appear white if audio is being received on that channel
+* Guard - Right click on the frequency of a Channel to enable Guard for the mission specific channel Guard; a G will follow the frequency if this is enabled; the frequency text will turn Red instead of white if receiving on Guard.
+* Active Channel - The dot next to the active channel will be Green when no audio is being sent through; it will appear white if audio is being received on that channel; You can make a radio active by clicking on the frequency
 * Inactive Channel - The dot next to inactive (but not disabled) channels will be Orange 
 * Disabled Channel - The dot next to disabled channels will be Red and either cannot be switched to in any manner while using the select module/aircraft
 
-####Hi-Fi DCS Modules
-In Hi-Fi DCS modules, DCS-SimpleRadio, when properly installed, will link directly to the In-Game Cockpit radio settings. What you see in DCS is what SimpleRadio will follow, this includes Radio Frequencies, Radio Channels, Radio Volume, Channel Guard, Radio Squelch etc... 
+####Hi-Fidelity DCS Modules
+In Hi-Fidielty DCS modules, DCS-SRS, when properly installed, will link directly to the In-Game Cockpit radio settings. What you see in DCS is what DCS-SRS will follow, this includes Radio Frequencies, Radio Channels, Radio Volume, Channel Guard, etc... 
 
 There are a few exceptions, namely the 
-A-10C/Gazelle : In order to change the active radio channel, you must use the Keybindings set in the SimpleRadio Client
-
+A-10C/Gazelle/M2000-C : In order to change the active radio channel, you must use the Keybindings set in the SimpleRadio Client as these Aircraft in RL have HOTAS radio controls or in the case of the Gazelle, no animated controls yet.
 
 ##Server Setup
-In order to host a DCS-SimpleRadio server, you must forward the following UDP/TCP ports: 5002, 5010. Once the necessary ports are open, simply run the 'SR-Server.exe'
+In order to host a DCS-SimpleRadio server, you must forward the following UDP/TCP ports: 5002, 5010. Once the necessary ports are open, simply run the 'SR-Server.exe'. It does not have to be run on a PC running DCS!
 
 ####Start/Stop Server
 Start and stop the server
@@ -110,10 +108,13 @@ View names of connected clients; The names of the clients will be displayed as f
 Kick a client to kick that client
 Ban a client to ban that client
 
-####Secure Coalition Radios On/Off: TODO
+####Secure Coalition Radios On/Off
+When turned ON - Each coalition can only hear other radios of the same Coalition. I.e. Red to Red, Blue to Blue, Spectator to Spectator
+
+When tuned OFF - Any coalition can hear any other coalitions radio. To keep your radio secure from eavesdropping, don't publish your frequencies to the enemy or if available, use encryption :+1: 
 
 ####Spectator Audio:
-When the button shows 'Enabled' spectators are given the ability to use SimpleRadio as if they were in a FC3 ship and may send/receive on any channel they select
+When the button shows 'Enabled' spectators are given the ability to use SimpleRadio as if they were in a FC3 ship and may send/receive on any channel they select. 
 
 ####Auto Export List: TODO
 
