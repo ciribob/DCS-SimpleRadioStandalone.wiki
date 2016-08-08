@@ -33,10 +33,10 @@ As of August 4th, 2016, the following features are available
 * Optional Radio Effects
 
 ## Installation & Setup
-1. Download and **extract **the .zip containing the latest release - available here: https://github.com/ciribob/DCS-SimpleRadioStandalone/releases
+1. Download and **extract** the .zip containing the latest release - available here: https://github.com/ciribob/DCS-SimpleRadioStandalone/releases
 
 2. Run the Installer.exe
-NOTE: If Windows prevents the .exe from running, click "Show More" followed by "Run Anyway"
+NOTE: If Windows prevents the .exe from running, click "Show More" followed by "Run Anyway"; this applies to the Client and Server executables as well.
 
 3. Step 1: Pick Install Location - This is the arbitrary install path for SimpleRadio Standalone, typically something like C:\Program Files\DCS-SimpleRadio-Standalone
 Note this path, so you are able to navigate to the program folder after installation
@@ -111,7 +111,7 @@ Ban a client to ban that client
 ####Secure Coalition Radios On/Off
 When turned ON - Each coalition can only hear other radios of the same Coalition. I.e. Red to Red, Blue to Blue, Spectator to Spectator
 
-When tuned OFF - Any coalition can hear any other coalitions radio. To keep your radio secure from eavesdropping, don't publish your frequencies to the enemy or if available, use encryption :+1: 
+When tuened OFF - Any coalition can hear any other coalitions radio. To keep your radio secure from eavesdropping, don't publish your frequencies to the enemy or if available, use encryption :+1: 
 
 ####Spectator Audio:
 When the button shows 'Enabled' spectators are given the ability to use SimpleRadio as if they were in a FC3 ship and may send/receive on any channel they select. 
