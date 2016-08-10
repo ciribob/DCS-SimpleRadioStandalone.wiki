@@ -124,7 +124,10 @@ If this is your first time hosting a server, there are plenty of guides on the i
 
 ##Roadmap/Wishlist: 
 Positional Audio
+
 Line of Sight Audio
+
 Auto connect when connecting to DCS Server
+
 
 ##Troubleshooting: TODO
