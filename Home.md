@@ -93,6 +93,8 @@ In Hi-Fidielty DCS modules, DCS-SRS, when properly installed, will link directly
 There are a few exceptions, namely the 
 A-10C/Gazelle/M2000-C : In order to change the active radio channel, you must use the Keybindings set in the SimpleRadio Client as these Aircraft in RL have HOTAS radio controls or in the case of the Gazelle, no animated controls yet.
 
+####Encryption TODO
+
 ##Server Setup
 In order to host a DCS-SimpleRadio server, you must forward the following UDP/TCP ports: 5002, 5010. Once the necessary ports are open, simply run the 'SR-Server.exe'. It does not have to be run on a PC running DCS!
 
