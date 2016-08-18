@@ -17,20 +17,22 @@ The goal of this project is to bring integrated Radio Comms into DCS similar to 
 
 The Standalone is meant to compliment other VOIP software, like TeamSpeak or Discord, allowing players to use Full Radio voice comms if they want with the eventual goal of the program automatically connecting when connecting to a multiplayer server. TS/Discord is then used as a fall back to establish frequencies or for those that don't have the radio.
 
-As of August 4th, 2016, the following features are available
+As of August 18th, 2016, the following features are available
 
 * All FC3 Aircraft with Realistic Radios and Frequencies + Guard Frequencies
 * All Clickable cockpit aircraft including Gazelle
 * Hotkeys for PTT + Switching Active Radio (Gazelle + A10C + Mirage + FC3 only)
 * In Cockpit PTT - UH-1H, Mi-8, L-39, F-86, Mig-15, Mig-21, F5, P-51D / TF-51D
 * Intercom Support in L-39
-* GCI / CA Radio
-* Voice encryption for A-10C and Mirage
+* GCI / CA / ATC Radio
+* Voice encryption for A-10C / Mirage / A-10A / F-15C / Gazelle
 * Radio Overlay indicating current frequencies, selected radio and active light when Transmitting or Receiving
 * Built from Scratch voice protocol using OPUS encoding - allows much greater flexibility as I'm not dependant on TS3 or Mumble.
 * Client Microphone Boost
 * Audio Separation - Left, Right or Both
 * Optional Radio Effects
+* Optional Line of Sight limitations (Server side)
+* Optional Radio Distance Limitations (Server Side)
 
 ## Installation & Setup
 1. Download and **extract** the .zip containing the latest release - available here: https://github.com/ciribob/DCS-SimpleRadioStandalone/releases
@@ -124,11 +126,14 @@ Outputs JSON every 30 seconds to clients-list.json. This can be used to show wha
 If this is your first time hosting a server, there are plenty of guides on the internet already dedicated to port forwarding! If you believe you have your ports forwarded and are still unable to get users connected to your server, make sure you have forwarded the ports on EVERY ROUTER between you and your ISP. Many times, your ISP will have a sort of virtual router installed or a physical router specific to your connection, somewhere in the physical node of your area. You are typically free to edit these, though the IP address to connect to them can vary. Call your ISP if you believe this is the case and cannot find the relevant IP to connect through
 
 ##Roadmap/Wishlist: 
-Positional Audio
+* Auto connect when connecting to DCS Server
+* 8-10 Radios for GCI / ATC / CA
+* Mic Click on/off
+* Server Favourites / History
+* Encryption Radio Effects
+* Signal / white noise when near the edge of radio range
 
-Line of Sight Audio
+##Troubleshooting: 
+Backup and then delete your Export.lua from Saved Games\DCS\Scripts, Saved Games\DCS.openalpha\Scripts, Saved Games\DCS.openbeta\Scripts. Then run the installer again.
 
-Auto connect when connecting to DCS Server
-
-
-##Troubleshooting: TODO
+Contact me on the forums (http://forums.eagle.ru/showthread.php?t=169387) with a screenshot of you Scripts folder, DCS.log, SimpleRadio logs, your Export.lua, operating system and any antivirus or firewall used and I'll help.
