@@ -139,3 +139,5 @@ If this is your first time hosting a server, there are plenty of guides on the i
 * Contact me on the forums (http://forums.eagle.ru/showthread.php?t=169387) with a screenshot of you Scripts folder, DCS.log, SimpleRadio logs, your Export.lua, operating system and any antivirus or firewall used and I'll help.
 
 * If you are unable to hook into dcs, delete your DCS-SR Install folder and run the installer again. Your settings WILL be saved.
+
+* If others hear an echo of your voice please read this post: http://forums.eagle.ru/showpost.php?p=2885040&postcount=631 Big thank you to Redacuragsr for solving it
