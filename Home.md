@@ -141,3 +141,8 @@ If this is your first time hosting a server, there are plenty of guides on the i
 * If you are unable to hook into dcs, delete your DCS-SR Install folder and run the installer again. Your settings WILL be saved.
 
 * If others hear an echo of your voice please read this post: http://forums.eagle.ru/showpost.php?p=2885040&postcount=631 Big thank you to Redacuragsr for solving it
+
+##Acknowledgements & Thanks: 
+* Nossarrian for this :+1: 
+* More TODO
+* https://github.com/jasl8r/P-Opus
