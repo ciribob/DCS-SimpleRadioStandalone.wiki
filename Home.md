@@ -72,9 +72,12 @@ Each radio slot functions the same; they will be combined below
 * Overlay Toggle Modifier - If this is set, this key must also be pressed to Hide or Display the SimpleRadio overlay
 
 ####Settings
-* Radio Effects On/Off - When this button reads 'On' any input through your select Input Device will be modulated to simulate the typical distortion that comes with speaking over these kinds of radios.
-* Radio # Audio Channel - If you have Stereo audio enabled for your Output Device, this determines which channels the relevant radio audio will be sent. Left for the Left Channel, Right for the Right Channel, Both for the Left AND Right channels simultaneously
+* Auto Connect Prompt - Enabled Auto-Connect notification, otherwise it will connect silently
+* Radio Rx/Tx Effects - Enabled the simulation of 'real-life radios'; when transmitting, all incoming traffic is muted
+* Radio Encryption Effects - Returns static/garbled audio when receiving encrypted audio transmits
 * Radio Switch works as PTT - When this button reads 'On', the keybinding used to switch between radios will also act as Push to Talk in addition to switching your active radio. Common PTT will still function
+* Radio # Audio Channel - If you have Stereo audio enabled for your Output Device, this determines which channels the relevant radio audio will be sent. Left for the Left Channel, Right for the Right Channel, Both for the Left AND Right channels simultaneously
+* Intercom Audio Channel - Same as radio audio channels, but for the intercom on multi-crew ships
 * Reset Radio Overlay - Clicking the RESET button will hide the overlay and anchor in the default position on your desktop with full Opacity (fully visible)
 
 ##SimpleRadio in DCS
