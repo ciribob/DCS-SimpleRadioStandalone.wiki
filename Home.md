@@ -17,7 +17,7 @@ The goal of this project is to bring integrated Radio Comms into DCS similar to 
 
 The Standalone is meant to compliment other VOIP software, like TeamSpeak or Discord, allowing players to use Full Radio voice comms if they want with the eventual goal of the program automatically connecting when connecting to a multiplayer server. TS/Discord is then used as a fall back to establish frequencies or for those that don't have the radio.
 
-As of August 18th, 2016, the following features are available
+As of September 126th, 2016, the following features are available
 
 * All FC3 Aircraft with Realistic Radios and Frequencies + Guard Frequencies
 * All Clickable cockpit aircraft including Gazelle
@@ -30,9 +30,13 @@ As of August 18th, 2016, the following features are available
 * Built from Scratch voice protocol using OPUS encoding - allows much greater flexibility as I'm not dependant on TS3 or Mumble.
 * Client Microphone Boost
 * Audio Separation - Left, Right or Both
-* Optional Radio Effects
+* Radio Effects for voice
 * Optional Line of Sight limitations (Server side)
 * Optional Radio Distance Limitations (Server Side)
+* Signal fading (volume) for Line of Sight Loss and over Distance
+* Expansion Radios - Ability to expand the existing radio set on the aircraft for training and ease of communication. (Server Side)
+* Optional IRL Transmit behaviour - Stops you hearing transmissions when transmitting on a radio (Server Side)
+
 
 ## Installation & Setup
 1. Download and **extract** the .zip containing the latest release - available here: https://github.com/ciribob/DCS-SimpleRadioStandalone/releases
@@ -73,8 +77,8 @@ Each radio slot functions the same; they will be combined below
 
 ####Settings
 * Auto Connect Prompt - Enabled Auto-Connect notification, otherwise it will connect silently
-* Radio Rx/Tx Effects - Enabled the simulation of 'real-life radios'; when transmitting, all incoming traffic is muted
-* Radio Encryption Effects - Returns static/garbled audio when receiving encrypted audio transmits
+* Radio Rx/Tx Effects - Enabled the simulation of squelch & mic click at the start and end of a transmission
+* Radio Encryption Effects - Enables simulation of Encryption & Decryption audio tones from a KY-58
 * Radio Switch works as PTT - When this button reads 'On', the keybinding used to switch between radios will also act as Push to Talk in addition to switching your active radio. Common PTT will still function
 * Radio # Audio Channel - If you have Stereo audio enabled for your Output Device, this determines which channels the relevant radio audio will be sent. Left for the Left Channel, Right for the Right Channel, Both for the Left AND Right channels simultaneously
 * Intercom Audio Channel - Same as radio audio channels, but for the intercom on multi-crew ships
@@ -134,9 +138,7 @@ TODO for Export requirements
 ##Roadmap/Wishlist: 
 * Auto connect when connecting to DCS Server
 * 8-10 Radios for GCI / ATC / CA
-* Mic Click on/off
 * Server Favourites / History
-* Encryption Radio Effects
 * Signal / white noise when near the edge of radio range
 
 ##Troubleshooting: 
