@@ -136,8 +136,6 @@ If this is your first time hosting a server, there are plenty of guides on the i
 TODO for Export requirements
 
 ##Roadmap/Wishlist: 
-* Auto connect when connecting to DCS Server
-* 8-10 Radios for GCI / ATC / CA
 * Server Favourites / History
 * Signal / white noise when near the edge of radio range
 
