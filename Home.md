@@ -142,6 +142,8 @@ TODO for Export requirements
 ##Troubleshooting: 
 * Backup and then delete your Export.lua from Saved Games\DCS\Scripts, Saved Games\DCS.openalpha\Scripts, Saved Games\DCS.openbeta\Scripts. Then run the installer again.
 
+* Follow the FULL list of instructions here https://forums.eagle.ru/showpost.php?p=2963204&postcount=1122
+
 * Contact me on the forums (http://forums.eagle.ru/showthread.php?t=169387) with a screenshot of you Scripts folder, DCS.log, SimpleRadio logs, your Export.lua, operating system and any antivirus or firewall used and I'll help.
 
 * If you are unable to hook into dcs, delete your DCS-SR Install folder and run the installer again. Your settings WILL be saved.
