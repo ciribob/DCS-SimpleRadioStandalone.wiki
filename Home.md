@@ -1,8 +1,8 @@
-#Welcome to the DCS-SimpleRadio Stand Alone wiki!
+# Welcome to the DCS-SimpleRadio Stand Alone wiki!
 
 If you find any information in this wiki/documentation, please leave a comment or contact one of the contributors.
 
-#Contents
+# Contents
 * Features & Project Goal
 * Installation/Updating
 * How to Uninstall
@@ -75,7 +75,7 @@ Each radio slot functions the same; they will be combined below
 * Overlay Toggle - Hide or Display the SimpleRadio overlay. The only Modules that allow the User to interact with the overlay are the FC3 Aircraft, SU-25T and GCI / Spectators Slot
 * Overlay Toggle Modifier - If this is set, this key must also be pressed to Hide or Display the SimpleRadio overlay
 
-####Settings
+#### Settings
 * Auto Connect Prompt - Enabled Auto-Connect notification, otherwise it will connect silently
 * Radio Rx/Tx Effects - Enabled the simulation of squelch & mic click at the start and end of a transmission
 * Radio Encryption Effects - Enables simulation of Encryption & Decryption audio tones from a KY-58
@@ -84,10 +84,10 @@ Each radio slot functions the same; they will be combined below
 * Intercom Audio Channel - Same as radio audio channels, but for the intercom on multi-crew ships
 * Reset Radio Overlay - Clicking the RESET button will hide the overlay and anchor in the default position on your desktop with full Opacity (fully visible)
 
-##SimpleRadio in DCS
+## SimpleRadio in DCS
 In order to move the SimpleRadio overlay, left-click on a Channel Name or Frequecy and drag.
 SimpleRadio WILL NOT FUNCTION if you are not connected to a server; troubleshooting must be done while connected to a SimpleRadio server
-####FC3/Su-25T Modules
+#### FC3/Su-25T Modules
 In the Lo-Fidelity modules (referred to here as FC3 modules) or spectator / CA / GCI slot there are no In-Game controls for SimpleRadio, everything must be done through the overlay and SimpleRadio keybinds
 * Frequency Change - 4 clickable buttons above and below the relevant radio Channel will increase and decrease the frequency respectively
 * Volume Control - the slider below a channel controls that channels volume
@@ -96,22 +96,22 @@ In the Lo-Fidelity modules (referred to here as FC3 modules) or spectator / CA /
 * Inactive Channel - The dot next to inactive (but not disabled) channels will be Orange 
 * Disabled Channel - The dot next to disabled channels will be Red and either cannot be switched to in any manner while using the select module/aircraft
 
-####Hi-Fidelity DCS Modules
+#### Hi-Fidelity DCS Modules
 In Hi-Fidielty DCS modules, DCS-SRS, when properly installed, will link directly to the In-Game Cockpit radio settings. What you see in DCS is what DCS-SRS will follow, this includes Radio Frequencies, Radio Channels, Radio Volume, Channel Guard, etc... 
 
 There are a few exceptions, namely the 
 A-10C/Gazelle/M2000-C : In order to change the active radio channel, you must use the Keybindings set in the SimpleRadio Client as these Aircraft in RL have HOTAS radio controls or in the case of the Gazelle, no animated controls yet.
 
-####Encryption TODO
+#### Encryption TODO
 
 ##Server Setup
 In order to host a DCS-SimpleRadio server, you must forward the following UDP/TCP ports: 5002, 5010. Once the necessary ports are open, simply run the 'SR-Server.exe'. It does not have to be run on a PC running DCS!
 
-####Start/Stop Server
+#### Start/Stop Server
 Start and stop the server
-####Clients: #
+#### Clients: #
 number of SR-Clients connected to the server
-####Client Admin
+#### Client Admin
 View names of connected clients; The names of the clients will be displayed as follows:
 * <whitespace> if the Client is not in a DCS mission
 * 'player' if the Client is in a Single Player DCS mission
@@ -119,27 +119,27 @@ View names of connected clients; The names of the clients will be displayed as f
 Kick a client to kick that client
 Ban a client to ban that client
 
-####Secure Coalition Radios On/Off
+#### Secure Coalition Radios On/Off
 When turned ON - Each coalition can only hear other radios of the same Coalition. I.e. Red to Red, Blue to Blue, Spectator to Spectator
 
 When turned OFF - Any coalition can hear any other coalitions radio. To keep your radio secure from eavesdropping, don't publish your frequencies to the enemy or if available, use encryption :+1: 
 
-####Spectator Audio:
+#### Spectator Audio:
 When the button shows 'Enabled' spectators are given the ability to use SimpleRadio as if they were in a FC3 ship and may send/receive on any channel they select. 
 
-####Auto Export List: 
+#### Auto Export List: 
 Outputs JSON every 30 seconds to clients-list.json. This can be used to show what users are connected to the server on a separate webpage or app.
 
 If this is your first time hosting a server, there are plenty of guides on the internet already dedicated to port forwarding! If you believe you have your ports forwarded and are still unable to get users connected to your server, make sure you have forwarded the ports on EVERY ROUTER between you and your ISP. Many times, your ISP will have a sort of virtual router installed or a physical router specific to your connection, somewhere in the physical node of your area. You are typically free to edit these, though the IP address to connect to them can vary. Call your ISP if you believe this is the case and cannot find the relevant IP to connect through
 
-##DCS Server Setup
+## DCS Server Setup
 TODO for Export requirements
 
-##Roadmap/Wishlist: 
+## Roadmap/Wishlist: 
 * Server Favourites / History
 * Signal / white noise when near the edge of radio range
 
-##Troubleshooting: 
+## Troubleshooting: 
 * Backup and then delete your Export.lua from Saved Games\DCS\Scripts, Saved Games\DCS.openalpha\Scripts, Saved Games\DCS.openbeta\Scripts. Then run the installer again.
 
 * Follow the FULL list of instructions here https://forums.eagle.ru/showpost.php?p=2963204&postcount=1122
@@ -150,7 +150,7 @@ TODO for Export requirements
 
 * If others hear an echo of your voice please read this post: http://forums.eagle.ru/showpost.php?p=2885040&postcount=631 Big thank you to Redacuragsr for solving it
 
-##Acknowledgements & Thanks: 
+## Acknowledgements & Thanks: 
 * Nossarrian for this :+1: 
 * More TODO
 * https://github.com/jasl8r/P-Opus
