@@ -54,17 +54,17 @@ NOTE: If your 1.5 and 2.0 saved games are in different parent folders, it is rec
 
 6. All done! The folder you selected for 'Step 1: Pick Install Location' should now open. If you would like, create a shortcut for the 'SR-ClientRadio.exe' and/or 'SR_Server.exe' depending on which you would like to  use.
 
-##How to Uninstall
+## How to Uninstall
 Run the 'Installer.exe' and click the 'Remove DCS-SimpleRadio Standalone' button; If you have any feedback that would have prevented the uninstallation, please contact the project owner on GitHub!
 
-##Client Setup
+## Client Setup
 First, you must run the 'SR-ClientRadio.exe' in order to configure (and connect to servers of) SimpleRadio!
-####General
+#### General
 Here you can select your Input (Microphone), Output Device (Speakers), modify the boost for both, preview your input audio, connect to a server,  and toggle the radio overlay.
 
 Preview audio will also preview any voice modulation; you hear what the server hears.
 
-####Controls
+#### Controls
 Here is where you set up your Key Bindings for SimpleRadio
 Each radio slot functions the same; they will be combined below
 
