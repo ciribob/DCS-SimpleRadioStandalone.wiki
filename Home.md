@@ -146,7 +146,7 @@ TODO for Export requirements
 
 * Follow the FULL list of instructions here https://forums.eagle.ru/showpost.php?p=2963204&postcount=1122
 
-* Contact me on the forums (http://forums.eagle.ru/showthread.php?t=169387) with a screenshot of you Scripts folder, DCS.log, SimpleRadio logs, your Export.lua, operating system and any antivirus or firewall used and I'll help.
+* Contact me on the forums (http://forums.eagle.ru/showthread.php?t=169387) or (more easily) Discord - https://discord.gg/baw7g3t with a screenshot of you Scripts folder, DCS.log, SimpleRadio logs, your Export.lua, operating system and any antivirus or firewall used and I'll help.
 
 * If you are unable to hook into dcs, delete your DCS-SR Install folder and run the installer again. Your settings WILL be saved.
 
