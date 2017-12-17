@@ -105,7 +105,9 @@ A-10C/Gazelle/M2000-C : In order to change the active radio channel, you must us
 #### Encryption TODO
 
 ## Server Setup
-In order to host a DCS-SimpleRadio server, you must forward the following UDP/TCP ports: 5002, 5010. Once the necessary ports are open, simply run the 'SR-Server.exe'. It does not have to be run on a PC running DCS!
+In order to host a DCS-SimpleRadio server, you must forward the following TCP ports: 5002, 5003. Once the necessary ports are open, simply run the 'SR-Server.exe'. It does not have to be run on a PC running DCS! You can edit the default server port by editing the server.cfg.
+
+If you edit - make sure to update your port forwarding and always open the port one above the one you set in server.cfg as well. I.e set 5004 - open 5004 and 5005
 
 #### Start/Stop Server
 Start and stop the server
