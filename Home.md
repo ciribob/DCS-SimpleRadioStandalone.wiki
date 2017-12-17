@@ -129,6 +129,23 @@ When turned OFF - Any coalition can hear any other coalitions radio. To keep you
 #### Spectator Audio:
 When the button shows 'Enabled' spectators are given the ability to use SimpleRadio as if they were in a FC3 ship and may send/receive on any channel they select. 
 
+#### Auto Connect Feature - Server Owners ONLY - Clients don't need this file!
+
+To enable SRS clients to be prompted automatically to connect just add the DCS-SRS-AutoConnectGameGUI.lua to the appropriate DCS Saved Games folder e.g. DCS.openbeta/Scripts/**Hooks**, DCS.openalpha/Scripts/**Hooks** or jut DCS/Scripts/**Hooks**
+
+Edit the line shown below in your DCS-SRS-AutoConnectGameGUI.lua to your server address where SRS server is running. Port is optional. DCS must be restarted on the server for this file and any changes to take effect.
+
+```lua
+-- CHANGE FROM
+SRSAuto.SERVER_SRS_HOST = "127.0.0.1" -- Port optional e.g. "127.0.0.1:5002"
+
+--TO
+SRSAuto.SERVER_SRS_HOST = "5.189.162417:5014" -- BuddySpike One
+-- OR
+SRSAuto.SERVER_SRS_HOST = " 37.59.10.136" -- TAW One (port optional)
+
+```
+
 #### Auto Export List: 
 Outputs JSON every 30 seconds to clients-list.json. This can be used to show what users are connected to the server on a separate webpage or app.
 
