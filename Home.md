@@ -169,6 +169,20 @@ TODO for Export requirements
 
 * If others hear an echo of your voice please read this post: http://forums.eagle.ru/showpost.php?p=2885040&postcount=631 Big thank you to Redacuragsr for solving it
 
+* If your device is not being detected try enabling Allow More Inputs and restarting SRS - this may cause issues with Audio and other inputs. If there are problems - disable "Allow More Inputs" - Open your clientlog.txt and look for the device info like so:
+
+Found Device ID:c537046d-0000-0000-0000-504944564944 USB Receiver Usage: Generic Type: Device 
+Found Device ID:c537046d-0000-0000-0000-504944564944 USB Receiver Usage: VendorDefinedBegin Type: Device 
+Found Device ID:c33a046d-0000-0000-0000-504944564944 G413 Carbon Mechanical Gaming Keyboard Usage: Consumer Type: Device 
+Found Device ID:c33a046d-0000-0000-0000-504944564944 G413 Carbon Mechanical Gaming Keyboard Usage: -189 Type: Device 
+Found Device ID:c537046d-0000-0000-0000-504944564944 USB Receiver Usage: VendorDefinedBegin Type: Device 
+Found Device ID:c33a046d-0000-0000-0000-504944564944 G413 Carbon Mechanical Gaming Keyboard Usage: -189 Type: Device 
+Found Device ID:c537046d-0000-0000-0000-504944564944 USB Receiver Usage: -128 Type: Device 
+
+Find the device you want to use e.g. Found Device ID:c537046d-0000-0000-0000-504944564944 USB Receiver Usage: -128 Type: Device 
+Copy the ID c537046d-0000-0000-0000-504944564944
+And add into a file called whitelist.txt in your SRS Folder
+
 ## Acknowledgements & Thanks: 
 * Nossarrian for this :+1: 
 * More TODO
