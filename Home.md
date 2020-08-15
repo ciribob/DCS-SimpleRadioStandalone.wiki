@@ -25,9 +25,9 @@ As of September 126th, 2016, the following features are available
 * In Cockpit PTT - UH-1H, Mi-8, L-39, F-86, Mig-15, Mig-21, F5, P-51D / TF-51D
 * Intercom Support in L-39
 * GCI / CA / ATC Radio
-* Voice encryption for A-10C / Mirage / A-10A / F-15C / Gazelle
+* Voice encryption for A-10C / Mirage / A-10A / F-15C / Gazelle / F/A-18C
 * Radio Overlay indicating current frequencies, selected radio and active light when Transmitting or Receiving
-* Built from Scratch voice protocol using OPUS encoding - allows much greater flexibility as I'm not dependant on TS3 or Mumble.
+* Built from Scratch voice protocol using OPUS encoding - allows much greater flexibility as I'm not dependent on TS3 or Mumble.
 * Client Microphone Boost
 * Audio Separation - Left, Right or Both
 * Radio Effects for voice
