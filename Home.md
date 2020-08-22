@@ -8,7 +8,7 @@ If you find any information in this wiki/documentation which requires correction
 * [How to Uninstall](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#how-to-uninstall)
 * [Client Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#client-setup)
 * [SimpleRadio in DCS](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#simpleradio-in-dcs)
-* Server Setup
+* SRS Server Setup
 * Roadmap/Wishlist
 
 ## Features & Project Goal
@@ -105,7 +105,7 @@ A-10C/Gazelle/M2000-C : In order to change the active radio channel, you must us
 
 #### Encryption TODO
 
-## Server Setup
+## SRS Server Setup
 In order to host a DCS-SimpleRadio server, you must forward the following TCP and UDP port 5002. Once the necessary ports are open, simply run the 'SR-Server.exe'. It does not have to be run on a PC running DCS! You can edit the default server port by editing the server.cfg.
 
 If you edit - make sure to update your port forwarding and always forward both protocols TCP and UDP
