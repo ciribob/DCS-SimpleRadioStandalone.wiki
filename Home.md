@@ -18,11 +18,11 @@ If you find any information in this wiki/documentation which requires correction
 ## Features & Project Goal
 The DCS SimpleRadio Standalone (DCS-SRS) is a project originating as a TeamSpeak 3 plugin called DCS-SimpleRadio.
 
-The goal of this project is to bring integrated Radio Comms into DCS similar to my existing TS plugin and others (Aries, UniversRadio, TARS) but **without** relying on TeamSpeak. 
+The goal of this project is to bring integrated Radio Comms into DCS similar to my existing TS plugin and other plugins (Aries, UniversRadio, TARS), however, **without** relying on TeamSpeak. 
 
-The Standalone is meant to compliment other VOIP software, like TeamSpeak or Discord, allowing players to use Full Radio voice comms if they want with the eventual goal of the program automatically connecting when connecting to a multiplayer server. TS/Discord is then used as a fall back to establish frequencies or for those that don't have the radio.
+SimpleRadio Standalone is meant to complement other VOIP software, such as TeamSpeak or Discord, allowing players to use "full radio voice comms" in DCS World, should the player desire, along with the option for the SRS client to automatically connect to a DCS-SRS multiplayer server. TS/Discord is then used as a fall back to establish frequencies, or for those that don't have the radio.
 
-As of September 126th, 2016, the following features are available
+As of September 26th, 2016, the following features are available:
 
 * All FC3 Aircraft with Realistic Radios and Frequencies + Guard Frequencies
 * All Clickable cockpit aircraft including Gazelle
