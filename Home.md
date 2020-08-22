@@ -1,6 +1,6 @@
 # Welcome to the DCS-SimpleRadio Stand Alone wiki!
 
-If you find any information in this wiki/documentation, please leave a comment or contact one of the contributors.
+If you find any information in this wiki/documentation which requires correction or updating, please leave a comment, contact one of the contributors, or leave a message on the [SRS discord](https://discord.com/channels/298054423656005632/473947464349646848).
 
 # Contents
 * Features & Project Goal
