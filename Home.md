@@ -16,7 +16,7 @@ If you find any information in this wiki/documentation which requires correction
 
 
 ## Features & Project Goal
-The DCS SimpleRadio Standalone (DCS-SRS) is a project originating as a TeamSpeak 3 plugin called DCS-SimpleRadio
+The DCS SimpleRadio Standalone (DCS-SRS) is a project originating as a TeamSpeak 3 plugin called DCS-SimpleRadio.
 
 The goal of this project is to bring integrated Radio Comms into DCS similar to my existing TS plugin and others (Aries, UniversRadio, TARS) but **without** relying on TeamSpeak. 
 
