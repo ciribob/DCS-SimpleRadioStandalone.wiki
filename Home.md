@@ -24,9 +24,9 @@ SimpleRadio Standalone is meant to complement other VOIP software, such as TeamS
 
 As of September 26th, 2016, the following features are available:
 
-* All FC3 Aircraft with Realistic Radios and Frequencies + Guard Frequencies
-* All Clickable cockpit aircraft including Gazelle
-* Hotkeys for PTT + Switching Active Radio (Gazelle + A10C + Mirage + FC3 only)
+* All FC3 Aircraft with Realistic Radios and Frequencies + Guard Frequencies.
+* All "Full Fidelity Clickable" cockpit aircraft including the Gazelle.
+* Hotkeys for PTT + Switching Active Radio (Gazelle + A10C + Mirage + FC3 only).
 * In Cockpit PTT - UH-1H, Mi-8, L-39, F-86, Mig-15, Mig-21, F5, P-51D / TF-51D
 * Intercom Support in L-39
 * GCI / CA / ATC Radio
