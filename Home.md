@@ -8,8 +8,12 @@ If you find any information in this wiki/documentation which requires correction
 * [How to Uninstall](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#how-to-uninstall)
 * [Client Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#client-setup)
 * [SimpleRadio in DCS](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#simpleradio-in-dcs)
-* SRS Server Setup
-* Roadmap/Wishlist
+* [SRS Server Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#srs-server-setup)
+* [DCS Server Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#dcs-server-setup)
+* [Roadmap/Wishlist](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#roadmapwishlist)
+* [Troubleshooting](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#troubleshooting)
+* [Acknowledgements & Thanks](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#acknowledgements--thanks)
+
 
 ## Features & Project Goal
 The DCS SimpleRadio Standalone (DCS-SRS) is a project originating as a TeamSpeak 3 plugin called DCS-SimpleRadio
