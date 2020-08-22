@@ -3,7 +3,7 @@
 If you find any information in this wiki/documentation which requires correction or updating, please leave a comment, contact one of the contributors, or leave a message on the [SRS discord](https://discord.com/channels/298054423656005632/473947464349646848).
 
 # Contents
-* Features & Project Goal
+* [Features & Project Goals](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#features--project-goal)
 * Installation/Updating
 * How to Uninstall
 * Client Setup
