@@ -7,6 +7,7 @@ If you find any information in this wiki/documentation which requires correction
 * [Installation/Updating](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#installation--setup)
 * [How to Uninstall](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#how-to-uninstall)
 * [Client Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#client-setup)
+* [SimpleRadio in DCS](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#simpleradio-in-dcs)
 * Server Setup
 * Roadmap/Wishlist
 
