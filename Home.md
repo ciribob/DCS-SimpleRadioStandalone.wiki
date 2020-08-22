@@ -5,7 +5,7 @@ If you find any information in this wiki/documentation which requires correction
 # Contents
 * [Features & Project Goals](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#features--project-goal)
 * [Installation/Updating](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#installation--setup)
-* How to Uninstall
+* [How to Uninstall](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#how-to-uninstall)
 * Client Setup
 * Server Setup
 * Roadmap/Wishlist
