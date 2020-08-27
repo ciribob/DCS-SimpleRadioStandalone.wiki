@@ -27,7 +27,7 @@ As of September 26th, 2016, the following features are available:
 * All FC3 Aircraft with Realistic Radios and Frequencies + Guard Frequencies.
 * All "Full Fidelity Clickable" cockpit aircraft including the Gazelle.
 * Hotkeys for PTT + Switching Active Radio (Gazelle + A10C + FC3 only)*.
-* In Cockpit PTT (UH-1H, Mi-8, L-39, F-86, MiG-15, MiG-19 Mig-21, F-5E, P-51D/TF-51D, Yak-52, F-14)*.
+* In Cockpit PTT (UH-1H, Mi-8, L-39, F-86, MiG-15, MiG-19, Mig-21, F-5E, P-51D/TF-51D, Yak-52, F-14)*.
 * Intercom Support in L-39
 * GCI / CA / ATC Radio
 * Voice encryption for A-10C / Mirage / A-10A / F-15C / Gazelle / F/A-18C
