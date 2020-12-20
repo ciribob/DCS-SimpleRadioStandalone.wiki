@@ -4,10 +4,10 @@
 
 **Elements of main screen**
 
-* **Microphone selection box** - used to select which input device to use with SRS
-
-*** Audio Preview Button and graphical representation of volume above button**  
-When toggled on you will be able to hear what the microphone is hearing when listening to your output device
+* **Microphone**  
+Microphone selection box - used to select which input device to use with SRS  
+Grey audio preview box - visual representation of audio volume in blue when audio preview is enabled  
+**audio preview** click button to toggle on/off audio preview - when on audio picked up by the mic wil be played back through the output device (for testing etc..)  
 
 * **Speakers & Optional Mic Output**  
 The first selection box is to select which output device you'd like SRS to use to output comms audio.  
@@ -23,4 +23,18 @@ The right slection box allows selecting from servers saved in the 'Favorites' sc
 **show server settings** button displays the settings in effect on the connected server.
 
 * **Additional buttons**
-**toggle radio overlay** toggles on/off the SRS radio overlay
+**toggle radio overlay** toggles on/off the SRS radio overlay  
+**toggle AWACS overlay** toggles on/off the SRS AWACS overlay  
+**toggle client list** toggles on/off a list of users connected the the current SRS server  
+
+**EAM coalition password** does stuff that is stuff
+
+**EAM coalition name** does stuff that is stuff
+
+**connect external AWACS mode (eam)** does the best stuff
+
+**Current Profile:** shows name of the current SRS profile in use
+
+**Connected clients:  &  Current Position:** shows number fo clients connected to SRS server  &  shows users position in game
+
+* **Connection status** Shows connection health status to relative components, Server, VOIP , Game and [LotATC](https://www.lotatc.com)
