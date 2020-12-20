@@ -24,5 +24,5 @@ More information on this screen is available [here](https://github.com/ciribob/D
   
   
 ## Help
-![Help screen of SRS](https://github.com/ciribob/DCS-SimpleRadioStandalone/raw/master/docs/SRS_Help_screen.png)
+![Help screen of SRS](https://github.com/ciribob/DCS-SimpleRadioStandalone/raw/master/docs/SRS_Help_screen.png)  
 Help me if you can I'm feeling down.
