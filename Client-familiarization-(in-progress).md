@@ -1,6 +1,6 @@
-## On starting SRS the first time you'll be presented with a screen like this...
+## General
 
-![Main screen on first startup](https://github.com/ciribob/DCS-SimpleRadioStandalone/raw/master/docs/SRS_main_screen.png)
+![Main screen on first startup](https://github.com/ciribob/DCS-SimpleRadioStandalone/raw/master/docs/SRS_General_screen.png)
 
 **Elements of main screen**
 
@@ -38,3 +38,17 @@ The right slection box allows selecting from servers saved in the 'Favorites' sc
 **Connected clients:  &  Current Position:** shows number fo clients connected to SRS server  &  shows users position in game
 
 * **Connection status** Shows connection health status to relative components, Server, VOIP , Game and [LotATC](https://www.lotatc.com)
+
+
+
+
+## Controls
+
+
+## Favorites
+
+
+## Settings
+
+
+## Help
