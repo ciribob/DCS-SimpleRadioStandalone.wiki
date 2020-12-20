@@ -12,7 +12,8 @@ More information on this screen is available [here](https://github.com/ciribob/D
   
 ## Favorites
 ![Favorites screen of SRS](https://github.com/ciribob/DCS-SimpleRadioStandalone/raw/master/docs/SRS_Favorites_screen.png)  
-This screen allows creation of and lists favorite SRS servers.  More information on this screen is available [here](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/Favorites)  
+This screen allows creation of and lists favorite SRS servers.  
+More information on this screen is available [here](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/Favorites)  
   
   
   
