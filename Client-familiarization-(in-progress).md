@@ -43,12 +43,13 @@ The right slection box allows selecting from servers saved in the 'Favorites' sc
 
 
 ## Controls
-
+![Controls screen](https://github.com/ciribob/DCS-SimpleRadioStandalone/raw/master/docs/SRS_Controls_screen.png)
 
 ## Favorites
-
+![Favorites screen of SRS](https://github.com/ciribob/DCS-SimpleRadioStandalone/raw/master/docs/SRS_Favorites_screen.png)
 
 ## Settings
-
+![Settings screen of SRS](https://github.com/ciribob/DCS-SimpleRadioStandalone/raw/master/docs/SRS_Settings_screen.png)
 
 ## Help
+![Help screen of SRS](https://github.com/ciribob/DCS-SimpleRadioStandalone/raw/master/docs/SRS_Help_screen.png)
