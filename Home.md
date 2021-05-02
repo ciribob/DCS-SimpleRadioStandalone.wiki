@@ -157,9 +157,6 @@ Outputs JSON every 30 seconds to clients-list.json. This can be used to show wha
 
 If this is your first time hosting a server, there are plenty of guides on the internet already dedicated to port forwarding! If you believe you have your ports forwarded and are still unable to get users connected to your server, make sure you have forwarded the ports on EVERY ROUTER between you and your ISP. Many times, your ISP will have a sort of virtual router installed or a physical router specific to your connection, somewhere in the physical node of your area. You are typically free to edit these, though the IP address to connect to them can vary. Call your ISP if you believe this is the case and cannot find the relevant IP to connect through
 
-## DCS Server Setup
-TODO for Export requirements
-
 ## Roadmap/Wishlist: 
 * Server Favourites / History
 * Signal / white noise when near the edge of radio range
