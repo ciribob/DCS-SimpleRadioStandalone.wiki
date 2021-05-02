@@ -9,7 +9,7 @@ If you find any information in this wiki/documentation which requires correction
 * [Client Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#client-setup)
 * [SimpleRadio in DCS](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#simpleradio-in-dcs)
 * [SRS Server Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#srs-server-setup)
-* [DCS Server Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/DCS-Server-Setup)
+* [DCS Server Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP))
 * [Roadmap/Wishlist](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#roadmapwishlist)
 * [Troubleshooting](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#troubleshooting)
 * [Acknowledgements & Thanks](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#acknowledgements--thanks)
