@@ -1,13 +1,68 @@
 This page is aimed at Dedicated Server setups. If you find any information in this wiki/documentation which requires correction or updating, please leave a comment, contact one of the contributors, or leave a message on the [SRS discord](https://discord.com/channels/298054423656005632/473947464349646848).
 
 # Contents
+* [SRS Server Prerequisites]()
 * [SRS Server Installation]()
 * [Configuration]()
+* [SRS GUI Walkthrough]()
 * [Methods of Starting SR-Server](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP)#methods-of-starting-sr-server)
 * [Automatic Updating]()
 
-## Methods of Starting SR-Server
+## SRS Server Prerequisites
+_**W.I.P.**_
+In order to host a DCS-SimpleRadio server, you must forward the following TCP and UDP port 5002. Once the necessary ports are open, simply run the 'SR-Server.exe'. It does not have to be run on a PC running DCS! You can edit the default server port by editing the server.cfg.
 
+If you edit - make sure to update your port forwarding and always forward both protocols TCP and UDP.
+
+## SRS Server Installation
+_**W.I.P.**_
+
+## Configuration
+_**W.I.P.**_
+#### Auto Connect Feature - Server Owners ONLY - Clients don't need this file!
+
+To enable SRS clients to be prompted automatically to connect just add the DCS-SRS-AutoConnectGameGUI.lua to the appropriate DCS Saved Games folder e.g. DCS.openbeta/Scripts/**Hooks**, DCS.openalpha/Scripts/**Hooks** or jut DCS/Scripts/**Hooks**
+
+Edit the line shown below in your DCS-SRS-AutoConnectGameGUI.lua to your server address where SRS server is running. Port is optional. DCS must be restarted on the server for this file and any changes to take effect.
+
+```lua
+-- CHANGE FROM
+SRSAuto.SERVER_SRS_HOST = "127.0.0.1" -- Port optional e.g. "127.0.0.1:5002"
+
+--TO
+SRSAuto.SERVER_SRS_HOST = "5.189.162417:5014" -- BuddySpike One
+-- OR
+SRSAuto.SERVER_SRS_HOST = " 37.59.10.136" -- TAW One (port optional)
+```
+#### Auto Export List: 
+Outputs JSON every 30 seconds to clients-list.json. This can be used to show what users are connected to the server on a separate webpage or app.
+
+If this is your first time hosting a server, there are plenty of guides on the internet already dedicated to port forwarding! If you believe you have your ports forwarded and are still unable to get users connected to your server, make sure you have forwarded the ports on EVERY ROUTER between you and your ISP. Many times, your ISP will have a sort of virtual router installed or a physical router specific to your connection, somewhere in the physical node of your area. You are typically free to edit these, though the IP address to connect to them can vary. Call your ISP if you believe this is the case and cannot find the relevant IP to connect through.
+## SRS GUI Walkthrough
+_**W.I.P.**_
+#### Start/Stop Server
+Start and stop the server
+#### Clients: #
+number of SR-Clients connected to the server
+#### Client Admin
+View names of connected clients; The names of the clients will be displayed as follows:
+* <whitespace> if the Client is not in a DCS mission
+* 'player' if the Client is in a Single Player DCS mission
+* <DCS Multiplayer name> if the Client is in a Multi Player DCS mission
+Kick a client to kick that client
+Ban a client to ban that client
+
+#### Secure Coalition Radios On/Off
+When turned ON - Each coalition can only hear other radios of the same Coalition. I.e. Red to Red, Blue to Blue, Spectator to Spectator
+
+When turned OFF - Any coalition can hear any other coalitions radio. To keep your radio secure from eavesdropping, don't publish your frequencies to the enemy or if available, use encryption :+1: 
+
+#### Spectator Audio:
+When the button shows 'Enabled' spectators are given the ability to use SimpleRadio as if they were in a FC3 ship and may send/receive on any channel they select. 
+
+
+## Methods of Starting SR-Server
+_**W.I.P.**_
 In this section we will cover two methods of initialization for SR-Server.
 
 ### PowerShell Initialization Methods (Single Instance)
