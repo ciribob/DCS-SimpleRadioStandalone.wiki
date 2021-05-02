@@ -3,8 +3,9 @@ This page is aimed at Dedicated Server setups. If you find any information in th
 # Contents
 * [SRS Server Installation]()
 * [Configuration]()
-* [Methods of Starting SR-Server](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP))
+* [Methods of Starting SR-Server](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP)#methods-of-starting-sr-server)
 * [Automatic Updating]()
+
 
 
 
