@@ -1,8 +1,8 @@
 This page is aimed at Dedicated Server setups. If you find any information in this wiki/documentation which requires correction or updating, please leave a comment, contact one of the contributors, or leave a message on the [SRS discord](https://discord.com/channels/298054423656005632/473947464349646848).
 
 # Contents
-* [Prerequisites](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP)#prerequisites)
-* [Installation](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP)#installation)
+* [Prerequisiteshttps://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP)#srs-server-prerequisites)
+* [Installation](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP)#srs-server-installation)
 * [Configuration](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP)#configuration)
 * [GUI Walkthrough](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP)#gui-walkthrough)
 * [Methods of Starting SR-Server](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP)#methods-of-starting-sr-server)
@@ -17,7 +17,7 @@ If you edit - make sure to update your port forwarding and always forward both p
 ## SRS Server Installation
 _**W.I.P.**_
 
-## Configuration
+## SRS Server Configuration
 _**W.I.P.**_
 #### Auto Connect Feature - Server Owners ONLY - Clients don't need this file!
 
@@ -38,7 +38,7 @@ SRSAuto.SERVER_SRS_HOST = " 37.59.10.136" -- TAW One (port optional)
 Outputs JSON every 30 seconds to clients-list.json. This can be used to show what users are connected to the server on a separate webpage or app.
 
 If this is your first time hosting a server, there are plenty of guides on the internet already dedicated to port forwarding! If you believe you have your ports forwarded and are still unable to get users connected to your server, make sure you have forwarded the ports on EVERY ROUTER between you and your ISP. Many times, your ISP will have a sort of virtual router installed or a physical router specific to your connection, somewhere in the physical node of your area. You are typically free to edit these, though the IP address to connect to them can vary. Call your ISP if you believe this is the case and cannot find the relevant IP to connect through.
-## GUI Walkthrough
+## SRS Server GUI Walkthrough
 _**W.I.P.**_
 #### Start/Stop Server
 Start and stop the server
