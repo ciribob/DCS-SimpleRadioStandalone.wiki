@@ -11,7 +11,22 @@ This page is aimed at Dedicated Server setups. If you find any information in th
 
 ## Methods of Starting SR-Server
 
-Words Words
+In this section we will cover two methods of initialization for SR-Server. The first is PowerShell and the second is a Command Prompt.
+
+### PowerShell Initialization Methods
+Create a File called Start_SRS.ps1, open the file in your code / text file editor of choice. Copy the Code snippet below into the file.
+
+`$srsdir = "<INSERT YOUR SRS INSTALL FOLDER HERE"`
+
+`$srsEXE = "$srsdir\SR-Server.exe"`
+
+`start-process $srsexe -WorkingDirectory $srsdir`
+
+
+
+
+
+
 
 
 
