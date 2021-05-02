@@ -7,3 +7,9 @@ This page is aimed at Dedicated Server setups. If you find any information in th
 * [Automatic Updating]()
 
 
+
+## Methods of Starting SR-Server
+
+
+
+
