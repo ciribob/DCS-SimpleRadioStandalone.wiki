@@ -15,7 +15,10 @@ In order to host a DCS-SimpleRadio server, you must forward the following TCP an
 If you edit - make sure to update your port forwarding and always forward both protocols TCP and UDP.
 
 ## SRS Server Installation
-_**W.I.P.**_
+
+The simplest way to install is to run the SRS Auto Updater - and when prompted if you want to change settings - say Yes.
+
+On the installation window - untick install scripts as these are only required for clients.
 
 ## SRS Server Configuration
 _**W.I.P.**_
@@ -63,7 +66,10 @@ When the button shows 'Enabled' spectators are given the ability to use SimpleRa
 
 ## Methods of Starting SR-Server
 _**W.I.P.**_
-In this section we will cover two methods of initialization for SR-Server.
+In this section we will cover three methods of initialization for SR-Server.
+
+### Manual Server start
+The SRS Server can be started by simply double clicking on the SR-Server.exe to start.
 
 ### PowerShell Initialization Methods (Single Instance)
 PowerShell stores data in variables, variables are identifiable by the preceeding '$'. 
