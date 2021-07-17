@@ -70,20 +70,22 @@ Exports the player list to clients-list.json file in the SRS folder.
 Radios will only work if they have line of sight of one another.
 #### 9. Distance Limit
 Depending on the strength of the signal the radios might not have enough range to recieve signals.
-#### 10. 
-
-#### 11. 
-#### 11. 
-#### 11. 
-#### 11. 
-#### 11. 
-#### 11. 
-#### 7. Auto Export List
-Exports the player list to clients-list.json file in the SRS folder.
-#### 7. Auto Export List
-Exports the player list to clients-list.json file in the SRS folder.
-
-
+#### 10. IRL Radio Tx Behaviour
+Radio will simulate real life behaviour of that specific radio when transmitting.
+#### 11. IRL Radio Rx Behaviour
+Radio will simulate real life behaviour of that specific radio when recieving.
+#### 12. 
+#### 13. 
+#### 14. 
+#### 15. 
+#### 16. 
+#### 17. 
+#### 18. 
+#### 19. 
+#### 20. 
+#### 21. 
+#### 22. 
+#### 23. 
 
 ## Methods of Starting SR-Server
 _**W.I.P.**_
