@@ -43,25 +43,46 @@ Outputs JSON every 30 seconds to clients-list.json. This can be used to show wha
 If this is your first time hosting a server, there are plenty of guides on the internet already dedicated to port forwarding! If you believe you have your ports forwarded and are still unable to get users connected to your server, make sure you have forwarded the ports on EVERY ROUTER between you and your ISP. Many times, your ISP will have a sort of virtual router installed or a physical router specific to your connection, somewhere in the physical node of your area. You are typically free to edit these, though the IP address to connect to them can vary. Call your ISP if you believe this is the case and cannot find the relevant IP to connect through.
 ## SRS Server GUI Walkthrough
 _**W.I.P.**_
-#### Start/Stop Server
-Start and stop the server
-#### Clients: #
-number of SR-Clients connected to the server
-#### Client Admin
+![](https://github.com/ciribob/DCS-SimpleRadioStandalone/blob/master/docs/SRS_ServerGUI.png)
+
+#### 1. Start/Stop Server
+Starts and stops the SRS server.
+#### 2. Clients
+The number of SR-Clients connected to the server.
+#### 3. Port
+The Port the server is listening on.
+#### 4. Client Admin
 View names of connected clients; The names of the clients will be displayed as follows:
 * <whitespace> if the Client is not in a DCS mission
 * 'player' if the Client is in a Single Player DCS mission
 * <DCS Multiplayer name> if the Client is in a Multi Player DCS mission
 Kick a client to kick that client
 Ban a client to ban that client
-
-#### Secure Coalition Radios On/Off
+#### 5. Secure Coalition Radios On/Off
 When turned ON - Each coalition can only hear other radios of the same Coalition. I.e. Red to Red, Blue to Blue, Spectator to Spectator
 
 When turned OFF - Any coalition can hear any other coalitions radio. To keep your radio secure from eavesdropping, don't publish your frequencies to the enemy or if available, use encryption :+1: 
-
-#### Spectator Audio:
+#### 6. Spectator Audio
 When the button shows 'Enabled' spectators are given the ability to use SimpleRadio as if they were in a FC3 ship and may send/receive on any channel they select. 
+#### 7. Auto Export List
+Exports the player list to clients-list.json file in the SRS folder.
+#### 8. Line of Sight
+Radios will only work if they have line of sight of one another.
+#### 9. Distance Limit
+Depending on the strength of the signal the radios might not have enough range to recieve signals.
+#### 10. 
+
+#### 11. 
+#### 11. 
+#### 11. 
+#### 11. 
+#### 11. 
+#### 11. 
+#### 7. Auto Export List
+Exports the player list to clients-list.json file in the SRS folder.
+#### 7. Auto Export List
+Exports the player list to clients-list.json file in the SRS folder.
+
 
 
 ## Methods of Starting SR-Server
