@@ -74,18 +74,29 @@ Depending on the strength of the signal the radios might not have enough range t
 Radio will simulate real life behaviour of that specific radio when transmitting.
 #### 11. IRL Radio Rx Behaviour
 Radio will simulate real life behaviour of that specific radio when recieving.
-#### 12. 
-#### 13. 
-#### 14. 
-#### 15. 
-#### 16. 
-#### 17. 
-#### 18. 
-#### 19. 
-#### 20. 
-#### 21. 
-#### 22. 
-#### 23. 
+#### 12. Radio Expansion
+#### 13. Allow Radio Encryption
+This enables encryption for blue and red teams to stop them from being able to hear each other if tuned to the same frequency.
+#### 14. Check for beta updates
+When updating the server will include the beta branches for updates.
+#### 15. External AWACS Mode (EAM)
+This enables external DCS players to communicate as an AWACS
+#### 16. EAM blue coal. password
+Blue Force password for EAM connections
+#### 17. EAM red coal. password
+Red Force password for EAM connections
+#### 18. Test Frequencies AM (Mhz)
+SRS test frequencies
+#### 19. Show Tuned/Client Count
+When in the sim, it will show the number of clients tuned into that specific frequency. Disable this feature if you do not wish for players to get this information through SRS.
+#### 20. Global Lobby Freq. AM (Mhz)
+This frequency will be audible by both teams simultaniously.
+#### 21. LotATC Transponder Export
+This will allow for transponder beeps to be broadcast through SRS from LotATC.
+#### 22. Show Transmitter Name
+This will show the pilot player or AWACS player that is speaking on the radio.
+#### 23. Retransmit Hop/Node Count
+The amount of retrans hops a broadcast can travel through.
 
 ## Methods of Starting SR-Server
 _**W.I.P.**_
