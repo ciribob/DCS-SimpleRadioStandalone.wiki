@@ -75,6 +75,7 @@ Radio will simulate real life behaviour of that specific radio when transmitting
 #### 11. IRL Radio Rx Behaviour
 Radio will simulate real life behaviour of that specific radio when recieving.
 #### 12. Radio Expansion
+This will add additional radios for aircraft that either did not have them or only had a single radio.
 #### 13. Allow Radio Encryption
 This enables encryption for blue and red teams to stop them from being able to hear each other if tuned to the same frequency.
 #### 14. Check for beta updates
