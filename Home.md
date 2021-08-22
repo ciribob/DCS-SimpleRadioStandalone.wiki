@@ -8,6 +8,7 @@ If you find any information in this wiki/documentation which requires correction
 * [How to Uninstall](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#how-to-uninstall)
 * [Client Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#client-setup)
 * [SimpleRadio in DCS](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#simpleradio-in-dcs)
+* [Encryption (WIP)](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#encryption-wip)
 * [SRS Server Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP))
 * [Roadmap/Wishlist](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#roadmapwishlist)
 * [Troubleshooting](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#troubleshooting)
@@ -107,12 +108,17 @@ In Hi-Fidielty DCS modules, DCS-SRS, when properly installed, will link directly
 There are a few exceptions, namely the 
 A-10C/Gazelle/M2000-C : In order to change the active radio channel, you must use the Keybindings set in the SimpleRadio Client as these Aircraft in RL have HOTAS radio controls or in the case of the Gazelle, no animated controls yet.
 
-#### Encryption (WIP)
+## Encryption (WIP)
 
 **NOTICE:** This information is gathered experimentally, so some information
  may be missing, particularly regarding which radios support encryption for the
  in-cockpit aircraft. For aircraft with ODU controlled radios, there may be
  multiple methods to enable encryption; only those tested are described here.
+
+"Radio Encryption Effects" must be enabled in client settings to hear the tones
+ described below.
+
+---
 
 In addition to the regular radio communications, SRS supports encrypted radio
  communications (to some degree) in most aircraft. Encrypted radios can still
@@ -127,13 +133,19 @@ There are two main methods to enable encryption, and they vary based on
  aircraft currently with in-cockpit controls are those with full-fidelity
  models.
 
-##### SRS overlay (method 1)
-This first method is the simplest, and is done entirely within the SRS overlay.
- When you load into an aircraft lacking binds/controls for encryption, either
- due to low-fidelity and/or lack of encryption equipment, the SRS overlay will
- add an "Enc" tab adjacent to your radio tab (see image)
+There is also a relay feature in some aircraft, like in EAM, but these have not
+ been tested; the F-14 and F-18 are two such aircraft. Relaying would
+ re-transmit across radios, essentially acting as a repeater.
 
-\[Insert image of SRS enc tab here\]
+### SRS overlay (method 1)
+This first method is the simplest, and is done entirely within the SRS overlay.
+ When you load into an aircraft lacking binds/controls for encryption, the SRS
+ overlay may add an "Enc" tab adjacent to your radio tab (see image). Aircraft
+ without encryption equipment may be able to use encryption, if the "allow
+ radio expansion" SRS server option is enabled; a radio with encryption support
+ is added to the overlay in this case.
+
+![SRS encryption tab for F-15](https://imgur.com/7kNwB6d.png)
 
 Choose the desired value, ensuring that those who wish to communicate
  securely choose the same value, and press enable. This value can be changed at
@@ -148,7 +160,7 @@ Choose the desired value, ensuring that those who wish to communicate
 
 The radios in External AWACS Mode (EAM) will use this method.
 
-##### In-cockpit controls (method 2) (WIP)
+### In-cockpit controls (method 2) (WIP)
 Aircraft in this category allow full (or near full) control of encryption
  through the aircrafts switches or systems. Because of this, the usable key
  values are typically no greater than 1-8 (see aircraft entry for specifics).
@@ -160,13 +172,13 @@ Aircraft in this category allow full (or near full) control of encryption
 The aircraft entries are as follows (excl --> one at a time):
 
 ---
-**A-10C II**
+#### A-10C II
 
 
 Sourced from: [https://forums.eagle.ru/topic/142491-dcs-simpleradio-standalone/](https://forums.eagle.ru/topic/142491-dcs-simpleradio-standalone/)
 
 Supported radios (all excl): UHF, VHF/UHF <br>
-Supported keys (changeable mid-flight): 1-5 **VERIFY**
+Supported keys (changeable mid-flight): 1-6 **VERIFY**
 
 1. Power on KY-58 and set mode to OP.
 2. Use knob to select desired key.
@@ -175,12 +187,13 @@ Supported keys (changeable mid-flight): 1-5 **VERIFY**
 Use key knob to change key.
 
 ---
-**AJS-37**
+#### AJS-37
 
-Untested/unknown.
+No encryption equipment. Can use SRS overlay (may need expanded radios set on
+ SRS server).
 
 ---
-**AV-8B**
+#### AV-8B
 
 Supported radios (all simul): UHF, VHF/UHF <br>
 Supported keys (changeable mid-flight): 1-6
@@ -191,29 +204,39 @@ Supported keys (changeable mid-flight): 1-6
 Use ODU button 5 "CD *" (* is key value) to cycle available keys.
 
 ---
-**Black Shark 2**
+#### Black Shark 2
 
 Untested/unknown.
 
 ---
-**F-5E**
+#### C-101
 
-Supports encryption (and HAVEQUICK)
-
-Untested.
+No encryption.
 
 ---
-**F-14 A/B**
+#### F-5E
 
-**WARNING:** Requires human in RIO seat, as encryption controls are there.
+Supports HAVE QUICK (HQ) mode. HQ requires another HQ-enabled aircraft to
+ receive communications (EAM cannot use HQ mode). Currently, the F-5E and
+ A-10C II are the only HQ-enabled aircraft (that I am aware of).
+
+1. Turn left-most UHF knob to A.
+2. Set mode knob to P (preset), to set full frequency.
+
+SRS overlay will show HQ, instead of AM or FM.
+
+---
+#### F-14 A/B
+
+**CAUTION:** Requires human in RIO seat, as encryption controls are there.
 
 Supported radios (all excl): UHF, VHF/UHF <br>
-Supported keys (fixed mid-flight): 1-8
+Supported keys (changeable mid-flight): 1-8
 
 1. Turn KY-28 knob to C, and select which radio to encrypt (left-side console).
 2. Wait for steady tone in selected radio, followed by two-tone beep.
 
-Use ground crew menu, or kneeboard, to change key.
+Use ground crew menu (somehow works mid-flight), or kneeboard, to change key.
 
 **NOTICE:** There will now be a 1-2s delay between keying and the beginning of
  transmission (for encrypted radio), so you must hold the PTT button longer
@@ -222,10 +245,10 @@ Use ground crew menu, or kneeboard, to change key.
 (F-14 documentation includes steps to enable)
 
 ---
-**F-16C**
+#### F-16C
 
 Supported radios (all excl): UHF, VHF/UHF <br>
-Supported keys (changeable mid-flight): 1-5
+Supported keys (changeable mid-flight): 1-6
 
 1. Turn on KY-58 power, then switch mode knob to C (back right side panel).
 2. Turn key knob clockwise at least once (doesn't start on key 1), to desired key.
@@ -234,25 +257,25 @@ Supported keys (changeable mid-flight): 1-5
 Use key knob on KY-58 panel to change key.
 
 ---
-**F/A-18C**
+#### F/A-18C
 
-Supported radios (limited excl): UHF **VERIFY** <br>
+Supported radios (limited excl): UHF <br>
 Supported keys (changeable mid-flight): 1-6
 
 1. Same KY-58 as F-16. See F-16 steps (ignore CRAD1/2 selection).
 
 ---
-**JF-17**
+#### JF-17
 
 Untested/unknown.
 
 ---
-**L-39**
+#### L-39
 
-Untested/unknown
+No encryption equipment. Can use SRS overlay (if expanded radios).
 
 ---
-**M-2000C**
+#### M-2000C
 
 Supported radios (limited simul): UHF <br>
 Supported keys (changeable mid-flight): 1-252
@@ -262,24 +285,24 @@ Supported keys (changeable mid-flight): 1-252
 Use SRS overlay to change key.
 
 ---
-**Mi-8MTV2**
+#### Mi-8MTV2
 
 Untested/unknown.
 
 ---
-**Mi-24P**
+#### Mi-24P
 
 Untested/unknown.
 
 ---
-**SA342 Gazelle**
+#### SA342 Gazelle
 
 Supports encryption.
 
 Untested.
 
 ---
-**UH-1H**
+#### UH-1H
 
 Untested/unknown.
 
