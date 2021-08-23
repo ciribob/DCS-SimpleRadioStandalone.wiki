@@ -177,14 +177,16 @@ The aircraft entries are as follows (excl --> one at a time):
 
 Sourced from: [https://forums.eagle.ru/topic/142491-dcs-simpleradio-standalone/](https://forums.eagle.ru/topic/142491-dcs-simpleradio-standalone/)
 
-Supported radios (all excl): UHF, VHF/UHF <br>
-Supported keys (changeable mid-flight): 1-6 **VERIFY**
+Supported radios (all excl): UHF, VHF (FM) <br>
+Supported keys (changeable mid-flight): 1-6
 
 1. Power on KY-58 and set mode to OP.
 2. Use knob to select desired key.
 3. Turn to C/RAD 1 or C/RAD 2, to encrypt desired radio.
 
 Use key knob to change key.
+
+For HAVE QUICK (HQ), turn UHF 100MHz selector to A.
 
 ---
 #### AJS-37
@@ -206,7 +208,7 @@ Use ODU button 5 "CD *" (* is key value) to cycle available keys.
 ---
 #### Black Shark 2
 
-Untested/unknown.
+No encryption.
 
 ---
 #### C-101
@@ -216,9 +218,9 @@ No encryption.
 ---
 #### F-5E
 
-Supports HAVE QUICK (HQ) mode. HQ requires another HQ-enabled aircraft to
- receive communications (EAM cannot use HQ mode). Currently, the F-5E and
- A-10C II are the only HQ-enabled aircraft (that I am aware of).
+Only supports HAVE QUICK (HQ) mode. HQ requires another HQ-enabled aircraft
+ to receive communications (EAM cannot use HQ mode). Currently, the F-5E
+ and A-10C II are the only HQ-enabled aircraft (that I am aware of).
 
 1. Turn left-most UHF knob to A.
 2. Set mode knob to P (preset), to set full frequency.
@@ -264,6 +266,8 @@ Supported keys (changeable mid-flight): 1-6
 
 1. Same KY-58 as F-16. See F-16 steps (ignore CRAD1/2 selection).
 
+Use fill/key knob to change keys.
+
 ---
 #### JF-17
 
@@ -287,24 +291,31 @@ Use SRS overlay to change key.
 ---
 #### Mi-8MTV2
 
-Untested/unknown.
+No encryption.
 
 ---
 #### Mi-24P
 
-Untested/unknown.
+No encryption.
 
 ---
 #### SA342 Gazelle
 
-Supports encryption.
+**CAUTION:** Easiest with co-pilot, as mode dials are partially obscured
+ from pilot view.
 
-Untested.
+Supported radios (all simul): UHF, VHF (FM) <br>
+Supported keys (changeable mid-flight): 1-252
+
+For UHF, turn mode selector to "NA" (second mode after 0/off). <br>
+For VHF, turn mode selector to "CH.OTAN" (second mode after off)
+
+ Use SRS overlay to change keys.
 
 ---
 #### UH-1H
 
-Untested/unknown.
+No encryption.
 
 ---
 
