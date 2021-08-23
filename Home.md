@@ -8,7 +8,7 @@ If you find any information in this wiki/documentation which requires correction
 * [How to Uninstall](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#how-to-uninstall)
 * [Client Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#client-setup)
 * [SimpleRadio in DCS](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#simpleradio-in-dcs)
-* [Encryption (WIP)](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#encryption)
+* [Encryption](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#encryption)
 * [SRS Server Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP))
 * [Roadmap/Wishlist](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#roadmapwishlist)
 * [Troubleshooting](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#troubleshooting)
