@@ -8,7 +8,7 @@ If you find any information in this wiki/documentation which requires correction
 * [How to Uninstall](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#how-to-uninstall)
 * [Client Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#client-setup)
 * [SimpleRadio in DCS](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#simpleradio-in-dcs)
-* [Encryption (WIP)](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#encryption-wip)
+* [Encryption (WIP)](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#encryption)
 * [SRS Server Setup](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki/SRS-Server-(WIP))
 * [Roadmap/Wishlist](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#roadmapwishlist)
 * [Troubleshooting](https://github.com/ciribob/DCS-SimpleRadioStandalone/wiki#troubleshooting)
@@ -108,7 +108,7 @@ In Hi-Fidielty DCS modules, DCS-SRS, when properly installed, will link directly
 There are a few exceptions, namely the 
 A-10C/Gazelle/M2000-C : In order to change the active radio channel, you must use the Keybindings set in the SimpleRadio Client as these Aircraft in RL have HOTAS radio controls or in the case of the Gazelle, no animated controls yet.
 
-## Encryption (WIP)
+## Encryption
 
 **NOTICE:** This information is gathered experimentally, so some information
  may be missing, particularly regarding which radios support encryption for the
@@ -160,7 +160,7 @@ Choose the desired value, ensuring that those who wish to communicate
 
 The radios in External AWACS Mode (EAM) will use this method.
 
-### In-cockpit controls (method 2) (WIP)
+### In-cockpit controls (method 2)
 Aircraft in this category allow full (or near full) control of encryption
  through the aircrafts switches or systems. Because of this, the usable key
  values are typically no greater than 1-8 (see aircraft entry for specifics).
@@ -271,7 +271,10 @@ Use fill/key knob to change keys.
 ---
 #### JF-17
 
-Untested/unknown.
+No encryption.
+
+Does appear to contain buttons and functionality for encryption, but
+ they do not enable SRS encryption currently.
 
 ---
 #### L-39
