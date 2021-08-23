@@ -271,9 +271,9 @@ Use fill/key knob to change keys.
 ---
 #### JF-17
 
-No encryption.
+Can use SRS overlay (if expanded radios).
 
-Does appear to contain buttons and functionality for encryption, but
+Cockpit appears to contain buttons and functionality for encryption, but
  they do not enable SRS encryption currently.
 
 ---
