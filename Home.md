@@ -202,6 +202,7 @@ Supported keys (changeable mid-flight): 1-6
 
 1. Select COMM1 or COMM2 using UFC dials.
 2. Press ODU button 4 "PLN" to change to "CIPH".
+3. Press ODU button 5 at least once to change the key to a valid one (1-6).
 
 Use ODU button 5 "CD *" (* is key value) to cycle available keys.
 
