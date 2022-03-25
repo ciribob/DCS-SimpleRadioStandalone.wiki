@@ -78,25 +78,33 @@ Radio will simulate real life behaviour of that specific radio when recieving.
 This will add additional radios for aircraft that either did not have them or only had a single radio.
 #### 13. Allow Radio Encryption
 This enables encryption for blue and red teams to stop them from being able to hear each other if tuned to the same frequency.
-#### 14. Check for beta updates
+#### 14. Strict Radio Encryption
+When set, radios with encryption enabled will be unable to process unencrypted transmissions and unecrypted transmissions received will be output as noise.
+#### 15. Check for beta updates
 When updating the server will include the beta branches for updates.
-#### 15. External AWACS Mode (EAM)
+#### 16. External AWACS Mode (EAM)
 This enables external DCS players to communicate as an AWACS
-#### 16. EAM blue coal. password
+#### 17. EAM blue coal. password
 Blue Force password for EAM connections
-#### 17. EAM red coal. password
+#### 18. EAM red coal. password
 Red Force password for EAM connections
-#### 18. Test Frequencies AM (Mhz)
+#### 19. Test Frequencies AM (Mhz)
 SRS test frequencies
-#### 19. Show Tuned/Client Count
+#### 20. Show Tuned/Client Count
 When in the sim, it will show the number of clients tuned into that specific frequency. Disable this feature if you do not wish for players to get this information through SRS.
-#### 20. Global Lobby Freq. AM (Mhz)
+#### 21. Global Lobby Freq. AM (Mhz)
 This frequency will be audible by both teams simultaniously.
-#### 21. LotATC Transponder Export
+#### 22. Ignore Radio Effect on Global Freq
+Transmissions made on global lobby frequencies will not have radio effects (high/low-pass filters, distance interference) applied.
+#### 23. LotATC Transponder Export
 This will allow for transponder beeps to be broadcast through SRS from LotATC.
-#### 22. Show Transmitter Name
+#### 24. Show Transmitter Name
 This will show the pilot player or AWACS player that is speaking on the radio.
-#### 23. Retransmit Hop/Node Count
+#### 25. Log Received Transmissions
+All transmissions made by connect clients will be logged to ```/SRS-Server Location/YYYY-MM-DD-transmissionlog.CSV```, with a new log created daily.
+#### 26. Transmission Archive Time 
+The amount of days logs will be retained for before being automatically deleted.
+#### 27. Retransmit Hop/Node Count
 The amount of retrans hops a broadcast can travel through.
 
 ## Methods of Starting SR-Server
@@ -140,10 +148,3 @@ $srsEXE = "$srsdir\SR-Server.exe"
 start-process $srsexe -ArgumentList $srsARGS -WorkingDirectory $srsdir
 ```
 ***
-
-
-
-
-
-
-
