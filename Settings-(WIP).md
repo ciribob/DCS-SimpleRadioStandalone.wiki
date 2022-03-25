@@ -108,6 +108,12 @@ Where the current profile is selected, deleted, renamed, or cloned, as
 * Determine whether (certain) DCS aircraft can control the SRS PTT with
  the in-game radio key transmit/selection bindings.
 
+#### Rotarty Style Frequency Increment/Decrement
+* When adjusting frequency with SRS hotkeys, allow values to roll over rather than increment. 
+* Default behaviour: ```123.900 --> 124.000```
+    Rotary Behaviour: ```123.900 --> 123.000```
+
+
 #### Push-to-Talk Release Delay (ms) - SRS Hotkeys only
 * Delay the end of transmission after the PTT key is released.
 
