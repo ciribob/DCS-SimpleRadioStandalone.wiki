@@ -105,8 +105,10 @@ In the Lo-Fidelity modules (referred to here as FC3 modules) or spectator / CA /
 #### Hi-Fidelity DCS Modules
 In Hi-Fidielty DCS modules, DCS-SRS, when properly installed, will link directly to the In-Game Cockpit radio settings. What you see in DCS is what DCS-SRS will follow, this includes Radio Frequencies, Radio Channels, Radio Volume, Channel Guard, etc... 
 
-There are a few exceptions, namely the 
-A-10C/Gazelle/M2000-C : In order to change the active radio channel, you must use the Keybindings set in the SimpleRadio Client as these Aircraft in RL have HOTAS radio controls or in the case of the Gazelle, no animated controls yet.
+There are a few exceptions, as not all cockpits have the necessary animations for SRS (namely the Hornet radio switch, M2000C, etc): In order to change the active radio channel, you must use the Keybindings set in the SimpleRadio Client.
+
+The best way to know is to click the `?` in the radio overlay when you are in the airframe of interest.
+
 
 ## Encryption
 
