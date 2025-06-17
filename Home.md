@@ -247,6 +247,16 @@ No encryption.
 </details>
 
 <details>
+<summary><h4>CH-47F</h4></summary>
+
+* Bring up the `CNI` page.
+* Select the radio you want to encrypt using the arrow on the left side.
+* Change the COMSEC MODE to `CIPHER`
+
+Currently (2.2.0.4) you have to use the overlay to change the key.
+</details>
+
+<details>
 <summary><h4>F-5E</h4></summary>
 
 Only supports HAVE QUICK (HQ) mode. HQ requires another HQ-enabled aircraft
