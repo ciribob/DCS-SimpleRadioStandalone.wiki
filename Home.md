@@ -172,6 +172,7 @@ Choose the desired value, ensuring that those who wish to communicate
 The radios in External AWACS Mode (EAM) will use this method.
 
 ### In-cockpit controls (method 2)
+
 Aircraft in this category allow full (or near full) control of encryption
  through the aircrafts switches or systems. Because of this, the usable key
  values are typically no greater than 1-8 (see aircraft entry for specifics).
@@ -182,8 +183,8 @@ Aircraft in this category allow full (or near full) control of encryption
 
 The aircraft entries are as follows (excl --> one at a time):
 
----
-#### A-10C II
+<details>
+<summary><h4>A-10C II</h4></summary>
 
 
 Sourced from: [https://forums.eagle.ru/topic/142491-dcs-simpleradio-standalone/](https://forums.eagle.ru/topic/142491-dcs-simpleradio-standalone/)
@@ -198,15 +199,16 @@ Supported keys (changeable mid-flight): 1-6
 Use key knob to change key.
 
 For HAVE QUICK (HQ), turn UHF 100MHz selector to A.
+</details>
 
----
-#### AJS-37
+<details>
+<summary><h4>AJS-37</h4></summary>
 
 No encryption equipment. Can use SRS overlay (may need expanded radios set on
  SRS server).
-
----
-#### AV-8B
+</details>
+<details>
+<summary><h4>AV-8B</h4></summary>
 
 Supported radios (all simul): UHF, VHF/UHF <br>
 Supported keys (changeable mid-flight): 1-6
@@ -216,19 +218,22 @@ Supported keys (changeable mid-flight): 1-6
 3. Press ODU button 5 at least once to change the key to a valid one (1-6).
 
 Use ODU button 5 "CD *" (* is key value) to cycle available keys.
+</details>
 
----
-#### Black Shark 2
-
-No encryption.
-
----
-#### C-101
+<details>
+<summary><h4>Black Shark (2 or 3)</h4></summary>
 
 No encryption.
+</details>
 
----
-#### F-5E
+<details>
+<summary><h4>C-101</h4></summary>
+
+No encryption.
+</details>
+
+<details>
+<summary><h4>F-5E</h4></summary>
 
 Only supports HAVE QUICK (HQ) mode. HQ requires another HQ-enabled aircraft
  to receive communications (EAM cannot use HQ mode). Currently, the F-5E
@@ -238,9 +243,9 @@ Only supports HAVE QUICK (HQ) mode. HQ requires another HQ-enabled aircraft
 2. Set mode knob to P (preset), to set full frequency.
 
 SRS overlay will show HQ, instead of AM or FM.
-
----
-#### F-14 A/B
+</details>
+<details>
+<summary><h4>F-14 A/B</h4></summary>
 
 **CAUTION:** Requires human in RIO seat, as encryption controls are there.
 
@@ -257,9 +262,10 @@ Use ground crew menu (somehow works mid-flight), or kneeboard, to change key.
  than w/o encryption.
 
 (F-14 documentation includes steps to enable)
+</details>
 
----
-#### F-16C
+<details>
+<summary><h4>F-16C</h4></summary>
 
 Supported radios (all excl): UHF, VHF/UHF <br>
 Supported keys (changeable mid-flight): 1-6
@@ -269,9 +275,9 @@ Supported keys (changeable mid-flight): 1-6
 3. Move cipher/plain switch to either CRAD1 or CRAD2 (slightly forward of KY-58 panel, right of stick).
 
 Use key knob on KY-58 panel to change key.
-
----
-#### F/A-18C
+</details>
+<details>
+<summary><h4>F/A-18C</h4></summary>
 
 Supported radios (limited excl): UHF <br>
 Supported keys (changeable mid-flight): 1-6
@@ -279,9 +285,9 @@ Supported keys (changeable mid-flight): 1-6
 1. Same KY-58 as F-16. See F-16 steps (ignore CRAD1/2 selection).
 
 Use fill/key knob to change keys.
-
----
-#### JF-17
+</details>
+<details>
+<summary><h4>JF-17</h4></summary>
 
 (As of 2.2.0.4):
 
@@ -292,14 +298,14 @@ Top-left arrow to cycle encryption:
 * PLN is no encryption
 
 Encryption key can be changed by toggling between MAST/SLAV.
-
----
-#### L-39
+</details>
+<details>
+<summary><h4>L-39</h4></summary>
 
 No encryption equipment. Can use SRS overlay (if expanded radios).
-
----
-#### M-2000C
+</details>
+<details>
+<summary><h4>M-2000C</h4></summary>
 
 Supported radios (limited simul): UHF <br>
 Supported keys (changeable mid-flight): 1-252
@@ -307,19 +313,19 @@ Supported keys (changeable mid-flight): 1-252
 1. Push green UHF CDE switch on UHF panel (toggles encryption on/off).
 
 Use SRS overlay to change key.
-
----
-#### Mi-8MTV2
-
-No encryption.
-
----
-#### Mi-24P
+</details>
+<details>
+<summary><h4>Mi-8MTV2</h4></summary>
 
 No encryption.
+</details>
+<details>
+<summary><h4>Mi-24P</h4></summary>
 
----
-#### SA342 Gazelle
+No encryption.
+</details>
+<details>
+<summary><h4>SA342 Gazelle</h4></summary>
 
 **CAUTION:** Easiest with co-pilot, as mode dials are partially obscured
  from pilot view.
@@ -331,14 +337,12 @@ For UHF, turn mode selector to "NA" (second mode after 0/off). <br>
 For VHF, turn mode selector to "CH.OTAN" (second mode after off)
 
  Use SRS overlay to change keys.
-
----
-#### UH-1H
+</details>
+<details>
+<summary><h4>UH-1H</h4></summary>
 
 No encryption.
-
----
-
+</details>
 
 ## Roadmap/Wishlist: 
 * Server Favourites / History
