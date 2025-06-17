@@ -20,6 +20,8 @@ The simplest way to install is to run the SRS Auto Updater - and when prompted i
 
 On the installation window - untick install scripts as these are only required for clients.
 
+Optionally, run with `-server` argument, which will skip the client install.
+
 ## SRS Server Configuration
 _**W.I.P.**_
 #### Auto Connect Feature - Server Owners ONLY - Clients don't need this file!
