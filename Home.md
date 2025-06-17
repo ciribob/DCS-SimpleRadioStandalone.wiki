@@ -200,6 +200,20 @@ Use key knob to change key.
 
 For HAVE QUICK (HQ), turn UHF 100MHz selector to A.
 </details>
+<details>
+<summary><h4>AH-64D</h4></summary>
+
+* Open the COM page.
+* At the top, select `UHF`, `FM`, or `HF`. (PB T4, T5, or T6)
+* At the bottom, select `SET` (PB B5)
+* On the right, R1 to change the `CIPHER`/`PLAIN`, R2 to change the key.
+
+Alternatively you can edit the preset:
+* COM page.
+* Left column select the preset, then `PRESET EDIT` (B6).
+* Then select the radio (UHF, FM, HF) to change, and edit the CIPHER/PLAIN and key to your heart's desires.
+
+</details>
 
 <details>
 <summary><h4>AJS-37</h4></summary>
