@@ -32,7 +32,7 @@ The right slection box allows selecting from servers saved in the 'Favorites' sc
 By default, all presets are saved next to the client executable.
 This is the `awacs.json`, `awacs-custom.json` as well as channelization text files.
 
-See the [Client Presets page](../Presets/Client) for more information.
+See the [Client Presets page](../Presets) for more information.
 
 The `Browse Presets folder` lets you pick a folder containing all the files, anywhere on your machine.
 This is an organization tool to be able to maintain different presets easily and not lose them on updates.
