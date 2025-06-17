@@ -75,3 +75,16 @@ The magic there is the modulation of type 6 which sets it to MIDS
 You can also use type 0 for AM and type 1 for FM modulation
 
 You'll see the radio has all 126 MIDS radio channels selectable in the radio channel dropdown
+
+## Server-side Preset
+
+as of 2.2.0.4, servers can now "push" presets to the connected clients, allowing shared named channelization.
+
+Create a `Presets/` folder next to the server executable.
+Add preset channelization as described in the [Channelization file section](#channelization-file).
+
+NOTE: you can find all the radio names by looking at the `DCS-SimpleRadioStandalone.lua` that ships in client scripts. The names are normalized alphanumerical lowercaser (`AN/ARC-210 COMM2` becaomes `anarc210comm2`). 
+
+In the server configuration, enable `Server Channel Presets`.
+
+If clients have opted in to the server channel presets, their channel list will reflect the server's.
