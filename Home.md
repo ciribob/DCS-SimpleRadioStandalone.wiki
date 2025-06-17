@@ -274,10 +274,10 @@ Use fill/key knob to change keys.
 ---
 #### JF-17
 
-Can use SRS overlay (if expanded radios).
+(As of 2.2.0.4):
 
-Cockpit appears to contain buttons and functionality for encryption, but
- they do not enable SRS encryption currently.
+CMS is encryption only, TRS is treated as HQ + encryption.
+Encryption key can be changed by toggling between MAST/SLAV.
 
 ---
 #### L-39
