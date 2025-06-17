@@ -1,5 +1,4 @@
-![Main screen on first startup](https://github.com/ciribob/DCS-SimpleRadioStandalone/raw/master/docs/SRS_General_screen.png)
-
+![Main screen on first startup](![image](https://github.com/user-attachments/assets/32e71c40-a09a-4bad-a1e8-96fda27cf8c8)
 **Elements of main screen**
 
 * **Microphone**  
