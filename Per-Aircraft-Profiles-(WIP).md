@@ -15,37 +15,42 @@ If you want different settings for the 2 variations you must use the full name o
 This applies to all aircraft that have variations.  
 Remember case, symbols and spaces are ignored.
 
-**Here is a list of current aircraft**
-* A10 (append A or C for version specific settings)
-* F14 (append A or B for version specific settings)
-* FA18C
-* MIG29 (append A, S, G as required)
-* SU27
-* SU33
-* P47
-* JF17
+## Current aircrafts (alphabetical order)
+
+* A10 (append A, C, C2 for version specific settings)
+* AJS37
+* AV8B
+* BF109
+* C101
+* Christen Eagle II --- check scoreboard name - I don't have module
+* F14 (append A or B for version specific settings) (append _2 for backseat)
+* F15C
+* F15E (append _2 for back seat)
 * F16
+* F5E
+* F86F
+* FA18C
 * FW190 (append A8 or D9 as required)
 * I16 (currently not supported in SRS)
-* MIG19
-* Christen Eagle II --- check scoreboard name - I don't have module
-* YAK52
-* AV8B
-* AJS37
-* SPITFIRE
-* F5E
-* M2000C
+* JF17
 * L39
-* C101
-* BF109
+* M2000C
+* MIG19
 * MIG21
-* F86F
-* F15C
-* SU25 (append T for Su-25T)
+* MIG29 (append A, S, G as required)
+* P47
 * P51D
+* SPITFIRE
+* SU25 (append T for Su-25T)
+* SU27
+* SU33
+* YAK52
 
-**Here is a list of current rotorcraft**
-* UH1H
-* SA342 (append xxxx as required) ((need to check/confirm suffix options)
-* MI8
+## Current rotorcrafts (ialphabetical order)
+* AH64D (append _2 for front seat. Only work with actually 2-person crew, otherwise only back seat config is used)
+* CH47F
 * KA50
+* MI8
+* OH58
+* SA342 (append L, M as required)
+* UH1H
