@@ -52,7 +52,8 @@ Download and run the [latest SRS-AutoUpdater.exe](https://github.com/ciribob/DCS
 
 Follow the instructions on screen, read carefully.
 
-### Manually using the installer (backup method)
+<details>
+<summary><h3>Manually using the installer (backup method)</h3></summary>
 1. Download and **extract** the .zip containing the latest release - available here: https://github.com/ciribob/DCS-SimpleRadioStandalone/releases
 
 2. Run the Installer.exe
@@ -66,6 +67,7 @@ Note this path, so you are able to navigate to the program folder after installa
 5. Step 3: Install Or Remove - To install or update to the latest version of DCS-SimpleRadio Standalone, click the 'Install/Update SimpleRadio' button. The installer may hang or become unresponsive until the dialogue indicating installation has completed appears. Updating should not change your keybindings! (We're thinking of you <3)
 
 6. All done! The folder you selected for 'Step 1: Pick Install Location' should now open. If you would like, create a shortcut for the 'SR-ClientRadio.exe' and/or 'SR_Server.exe' depending on which you would like to  use.
+</details>
 
 ## How to Uninstall
 Run the 'Installer.exe' and click the 'Remove DCS-SimpleRadio Standalone' button; If you have any feedback that would have prevented the uninstallation, please contact the project owner on GitHub!
