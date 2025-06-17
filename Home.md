@@ -285,7 +285,12 @@ Use fill/key knob to change keys.
 
 (As of 2.2.0.4):
 
-CMS is encryption only, TRS is treated as HQ + encryption.
+Using the arrow next to COMM1/2 for the radio you want to change.
+Top-left arrow to cycle encryption:
+* CMS is encryption only,
+* TRS is treated as HQ + encryption.
+* PLN is no encryption
+
 Encryption key can be changed by toggling between MAST/SLAV.
 
 ---
