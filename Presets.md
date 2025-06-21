@@ -80,7 +80,7 @@ You'll see the radio has all 126 MIDS radio channels selectable in the radio cha
 
 as of 2.2.0.4, servers can now "push" presets to the connected clients, allowing shared named channelization.
 
-Create a `Presets/` folder next to the server executable.
+Create a `Presets/` folder next to the server configuration file used (server.cfg by default, or the one passed in with `-cfg=`).
 Add preset channelization as described in the [Channelization file section](#channelization-file).
 
 NOTE: you can find all the radio names by looking at the `DCS-SimpleRadioStandalone.lua` that ships in client scripts. The names are normalized alphanumerical lowercaser (`AN/ARC-210 COMM2` becaomes `anarc210comm2`). 
